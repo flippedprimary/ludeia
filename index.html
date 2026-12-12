@@ -2,6 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
+<script>window.LUDEIA_25D={"1": "01", "9": "09"};(function(){var q=new URLSearchParams(location.hash.slice(1)),n=q.get("s"),m=q.get("modo");if(n&&window.LUDEIA_25D[n])location.replace("motor25d/"+(m==="oraculo"?"torre.html?s="+n:"index.html?nivel="+window.LUDEIA_25D[n]+"&desde=portada"));})();</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>LUDEIA · La Última Partida</title>
 <style>
@@ -391,7 +392,7 @@ const DOCENTE = new URLSearchParams(location.hash.slice(1)).get("modo")==="oracu
 if(!PERFIL.id){PERFIL.id=Math.random().toString(36).slice(2,10)+Date.now().toString(36).slice(-4);try{localStorage.setItem("oracle:perfil",JSON.stringify(PERFIL))}catch(e){}}
 const V = Object.assign({singular:"faro",plural:"faros",verbo:"encender",participio:"encendido",lugar:"Noesia"},A.vocab||{});
 const cap=s=>s.charAt(0).toUpperCase()+s.slice(1);
-function goSesion(n,modo){try{sessionStorage.setItem("oracle:nav","1")}catch(e){}location.hash=n?("s="+n+(modo?"&modo="+modo:"")):(modo==="salir"?"":"menu");location.reload()}
+function goSesion(n,modo){if(n&&window.LUDEIA_25D&&window.LUDEIA_25D[n]){var m=modo;location.href="motor25d/"+(m==="oraculo"?"torre.html?s="+n:"index.html?nivel="+window.LUDEIA_25D[n]+"&desde=portada");return}try{sessionStorage.setItem("oracle:nav","1")}catch(e){}location.hash=n?("s="+n+(modo?"&modo="+modo:"")):(modo==="salir"?"":"menu");location.reload()}
 const $ = id => document.getElementById(id);
 const store = {get(k){try{return JSON.parse(localStorage.getItem("oracle:"+A.id+":"+k))}catch(e){return null}},set(k,v){try{localStorage.setItem("oracle:"+A.id+":"+k,JSON.stringify(v))}catch(e){}}};
 function esc(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
@@ -914,7 +915,7 @@ function gate(n,msg,pideCodigo){
   if(pideCodigo)setTimeout(()=>$("g-input").focus(),30);
   $("g-go").onclick=async()=>{const c=$("g-input").value.trim();if(!c)return;$("g-status").textContent="Comprobando…";
     try{const r=await fetch(ENDPOINT+"?"+new URLSearchParams({accion:"entrar",sesion:n,codigo:c}));const j=await r.json();
-      if(j.ok){try{(j.sesiones&&j.sesiones.length?j.sesiones:[n]).forEach(k=>localStorage.setItem("oracle:acc:S"+k,String(j.id)))}catch(e){}if(SELECTED&&n===A.numSesion)enterSession();else goSesion(n)}
+      if(j.ok){try{(j.sesiones&&j.sesiones.length?j.sesiones:[n]).forEach(k=>localStorage.setItem("oracle:acc:S"+k,String(j.id)))}catch(e){}if(SELECTED&&n===A.numSesion&&!(window.LUDEIA_25D&&window.LUDEIA_25D[n]))enterSession();else goSesion(n)}
       else $("g-status").textContent="Código incorrecto o sesión cerrada."}catch(e){$("g-status").textContent="No se ha podido comprobar el código."}};
 }
 $("g-input").addEventListener("keydown",e=>{if(e.key==="Enter")$("g-go").click()});
@@ -1025,7 +1026,7 @@ const SESIONES=[
  ["T8 · 8.1–8.2","Clase 17"],["T8 · 8.3","Clases 18 y 19"],["Repaso","Clase 20"]];
 (function sesiones(){const box=$("sesgrid");for(let n=1;n<=15;n++){const b=document.createElement("button");b.className="ses";const av=ALL.find(a=>a.numSesion===n);const open=!!av;
   const s=SESIONES[n-1];b.innerHTML=`<strong>Sesión ${n}</strong><small>${s[1]}<br><span style="white-space:nowrap">${s[0]}</span><br>${open?esc(av.mundo||""):"Próximamente"}</small>${open?`<span class="acc" data-n="${n}"></span>`:""}`;b.setAttribute("aria-label",`Sesión ${n}, ${s[1]}, ${s[0]}${open?", "+(av.mundo||""):", próximamente"}`);b.disabled=!open;b.dataset.n=n;
-  if(open){b.classList.add("open");b.onclick=async()=>{if(!(await puedeEntrar(n)))return;if(SELECTED&&n===A.numSesion)enterSession();else goSesion(n)}}box.appendChild(b)}})();
+  if(open){b.classList.add("open");b.onclick=async()=>{if(!(await puedeEntrar(n)))return;if(SELECTED&&n===A.numSesion&&!(window.LUDEIA_25D&&window.LUDEIA_25D[n]))enterSession();else goSesion(n)}}box.appendChild(b)}})();
 (function chars(){const box=$("chars");CHARS.forEach(c=>{const b=document.createElement("button");b.className="char";b.setAttribute("aria-pressed","false");const cc=document.createElement("canvas");cc.width=48;cc.height=48;const x=cc.getContext("2d");x.imageSmoothingEnabled=false;drawChar(x,c,0,8,4,"down",0);b.appendChild(cc);const s=document.createElement("div");s.textContent=c.nombre;b.appendChild(s);
   b.onclick=()=>{box.querySelectorAll(".char").forEach(e=>e.setAttribute("aria-pressed","false"));b.setAttribute("aria-pressed","true");S.personaje=c.id;PERFIL.personaje=c.id;savePerfil();save();$("b-chars").disabled=false};box.appendChild(b)})})();
 $("b-chars").onclick=()=>show("s-story");
