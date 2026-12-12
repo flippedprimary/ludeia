@@ -1,0 +1,165 @@
+{
+ "atlas": "recursos/elementos.webp",
+ "piezas": {
+  "dado_encendido": {
+   "x": 0,
+   "y": 0,
+   "w": 803,
+   "h": 814,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "dado_apagado": {
+   "x": 805,
+   "y": 0,
+   "w": 801,
+   "h": 808,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "portal_apagado": {
+   "x": 0,
+   "y": 816,
+   "w": 446,
+   "h": 459,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "portal_activo": {
+   "x": 448,
+   "y": 816,
+   "w": 499,
+   "h": 459,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "atril_abierto": {
+   "x": 949,
+   "y": 816,
+   "w": 355,
+   "h": 447,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "puerta_cerrada": {
+   "x": 1306,
+   "y": 816,
+   "w": 461,
+   "h": 447,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "puerta_abierta": {
+   "x": 0,
+   "y": 1277,
+   "w": 463,
+   "h": 447,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "hito_obligatorio": {
+   "x": 465,
+   "y": 1277,
+   "w": 301,
+   "h": 379,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "hito_voluntario": {
+   "x": 768,
+   "y": 1277,
+   "w": 310,
+   "h": 378,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "hito_refuerzo": {
+   "x": 1080,
+   "y": 1277,
+   "w": 298,
+   "h": 377,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "hito_reto": {
+   "x": 1380,
+   "y": 1277,
+   "w": 305,
+   "h": 377,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "pedestal_hexagonal": {
+   "x": 0,
+   "y": 1726,
+   "w": 476,
+   "h": 370,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "cofre_abierto": {
+   "x": 478,
+   "y": 1726,
+   "w": 351,
+   "h": 359,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "atril_cerrado": {
+   "x": 831,
+   "y": 1726,
+   "w": 350,
+   "h": 350,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "efecto_rayo": {
+   "x": 1183,
+   "y": 1726,
+   "w": 273,
+   "h": 326,
+   "ancla": "suelo",
+   "aditivo": true
+  },
+  "estandarte": {
+   "x": 1458,
+   "y": 1726,
+   "w": 234,
+   "h": 324,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "cofre_cerrado": {
+   "x": 1694,
+   "y": 1726,
+   "w": 350,
+   "h": 299,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "efecto_anillo": {
+   "x": 0,
+   "y": 2098,
+   "w": 273,
+   "h": 227,
+   "ancla": "centro",
+   "aditivo": true
+  },
+  "efecto_chispas": {
+   "x": 275,
+   "y": 2098,
+   "w": 204,
+   "h": 210,
+   "ancla": "centro",
+   "aditivo": true
+  },
+  "cristal": {
+   "x": 481,
+   "y": 2098,
+   "w": 237,
+   "h": 194,
+   "ancla": "suelo",
+   "aditivo": false
+  }
+ }
+}

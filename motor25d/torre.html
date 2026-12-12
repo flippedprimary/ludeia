@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LUDEIA 2.5D · Torre de Control</title>
+<style>
+:root{--bg:#0b0d18;--panel:#1a1f38;--ink:#eef0ff;--gold:#f2c14e}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 system-ui,sans-serif}
+header{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:10px 14px;background:#141833;border-bottom:1px solid #f2c14e44}
+h1{font:600 20px Georgia,serif;color:#fff1c2;margin:0 12px 0 0}
+select,input,button{font:inherit;color:var(--ink);background:#252b52;border:1px solid #f2c14e77;border-radius:8px;padding:7px 10px}
+button.prim{background:var(--gold);color:#222}main{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(320px,1fr);gap:12px;padding:12px}
+@media (max-width:900px){main{grid-template-columns:1fr}}
+.panel{background:var(--panel);border:1px solid #f2c14e33;border-radius:12px;padding:10px}
+#mapa{position:relative;width:100%;aspect-ratio:16/9;background:#000 center/cover;border-radius:8px;overflow:hidden}
+.pt{position:absolute;transform:translate(-50%,-100%);font:600 12px system-ui;white-space:nowrap;cursor:pointer;text-align:center}
+.pt b{display:block;padding:1px 6px;border-radius:6px;background:#1b1c33;border:1px solid #fff5}.pt i{display:block;width:12px;height:12px;margin:2px auto 0;border-radius:50%;background:var(--gold);box-shadow:0 0 8px #000}
+.pt.pregunta b{background:#8a6512}.pt.oraculo b{background:#4b3f8a}.pt.fin b{background:#1f6b3f}.pt.off{opacity:.4}.pt.sel b{outline:2px solid var(--gold)}
+table{width:100%;border-collapse:collapse}td,th{padding:5px 6px;border-bottom:1px solid #ffffff14;text-align:left}tr.al{cursor:pointer}tr.al:hover{background:#ffffff0d}tr.off{opacity:.5}
+.chip{padding:1px 7px;border-radius:10px;background:#1b1c33;font-size:12px}.chip.pregunta{background:#8a6512}.chip.oraculo{background:#4b3f8a}.chip.fin{background:#1f6b3f}
+.sub{opacity:.75;font-size:13px}.codigo{font:700 18px monospace;color:var(--gold)}
+.modal{position:fixed;inset:0;background:#000a;display:none;align-items:flex-start;justify-content:center;padding:20px;overflow:auto;z-index:9}.modal.on{display:flex}
+.modal .caja{background:var(--panel);border:1px solid #f2c14e66;border-radius:12px;padding:14px 18px;max-width:820px;width:100%}
+li.p{color:#9fe8b8}li.e{color:#ff9a9a}li.m{color:#ffd88a}
+</style>
+</head>
+<body>
+<header>
+  <h1>Torre de Control · 2.5D</h1>
+  <select id="d-ses" aria-label="Sesión"></select>
+  <select id="d-grupo" aria-label="Grupo"><option value="">Todos los grupos</option></select>
+  <input id="d-clave" type="password" placeholder="Clave docente" style="width:140px">
+  <button id="d-entrar" class="prim">Conectar</button>
+  <span class="sub" id="d-status"></span><button id="d-salir" style="margin-left:auto">Salir</button>
+</header>
+<main>
+  <section class="panel">
+    <div id="d-kpi" style="margin-bottom:6px"></div>
+    <div id="mapa"><div class="sub" id="m-sin" style="padding:20px">Esta sesión se juega con el motor clásico.<br><br><button id="d-clasico" class="prim">Abrir su mapa en la Torre clásica</button></div></div>
+  </section>
+  <section class="panel">
+    <div id="d-acc" style="margin-bottom:8px"></div>
+    <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px"><button id="d-open">Abrir 4 h con código</button><button id="d-close">Cerrar</button><button id="d-prog">Programar…</button></div>
+    <table><thead><tr><th>Estudiante</th><th>Grupo</th><th>Estado</th><th id="d-thz">Dados</th><th>1.ª</th><th>Vidas</th></tr></thead><tbody id="d-rows"></tbody></table>
+    <p class="sub" id="d-empty"></p>
+  </section>
+</main>
+<div class="modal" id="m-det"><div class="caja"><h2 id="det-t"></h2><div id="det-b"></div><p><button id="det-x">Cerrar</button></p></div></div>
+<div class="modal" id="m-prog"><div class="caja"><h2>Programar acceso</h2>
+  <p>Sesiones: <span id="p-ses"></span></p>
+  <p><label>Desde <input type="datetime-local" id="p-desde"></label> <label>Hasta <input type="datetime-local" id="p-hasta"></label></p>
+  <p><label><input type="checkbox" id="p-cod"> Pedir código</label></p><p class="sub" id="p-status"></p>
+  <p><button class="prim" id="p-save">Guardar</button> <button id="p-cancel">Cancelar</button></p></div></div>
+<script src="js/educativo.js?v=f86ab88b"></script>
+<script>
+(async function () {
+  const $ = id => document.getElementById(id), esc = LUDEIA25.esc, fFecha = LUDEIA25.fFecha;
+  const json = async u => { try { const r = await fetch(u, { cache: "no-store" }); return r.ok ? await r.json() : null; } catch (e) { return null; } };
+  const cfg = await json("config.json") || {}, ENDPOINT = cfg.endpoint || "", SES = await json("recursos/sesiones.json") || { sesiones: [], niveles: {} };
+  const D = { alumnos: [], sel: null, A: null, ses: +(new URLSearchParams(location.search).get("s") || 1) };
+  SES.sesiones.forEach(a => { const o = document.createElement("option"); o.value = a.numSesion; o.textContent = `Sesión ${a.numSesion} · ${a.mundo || a.titulo}${SES.niveles[a.numSesion] ? " · 2.5D" : ""}`; $("d-ses").appendChild(o); });
+  for (let g = 7; g <= 14; g++) { const o = document.createElement("option"); o.textContent = "Grupo " + g; $("d-grupo").appendChild(o); }
+  try { $("d-clave").value = sessionStorage.getItem("oracle:clave") || ""; $("d-grupo").value = sessionStorage.getItem("oracle:grupo") || ""; } catch (e) {}
+  const clave = () => $("d-clave").value.trim();
+  const api = async p => (await fetch(ENDPOINT + "?" + new URLSearchParams(Object.assign({ clave: clave() }, p)))).json();
+  async function cargarSesion() {
+    $("d-ses").value = D.ses; const niv = SES.niveles[D.ses];
+    D.A = niv ? await json(`niveles/${niv}/contenido.json`) : null;
+    $("mapa").style.backgroundImage = niv ? `url(niveles/${niv}/mini.webp)` : "none"; $("m-sin").style.display = niv ? "none" : "block";
+    $("d-thz").textContent = D.A && D.A.vocab ? D.A.vocab.plural.replace(/^./, c => c.toUpperCase()) : "Zonas";
+  }
+  const offline = a => Date.now() - (a.ts || 0) > 90000;
+  const visibles = () => { const g = $("d-grupo").value; return D.alumnos.filter(a => !g || a.grupo === g); };
+  const EST = { historia: "Leyendo la historia", mapa: "En el mapa", pregunta: "Respondiendo", oraculo: "En la Sala de la Carta", fin: "Terminado" };
+  function pintar() {
+    const Lr = visibles().slice().sort((a, b) => (a.nombre || "").localeCompare(b.nombre || "", "es")), N = D.A ? D.A.zonas.length : 8;
+    $("d-kpi").textContent = `Conectados: ${Lr.filter(a => !offline(a)).length} · En la Sala de la Carta: ${Lr.filter(a => a.estado === "oraculo").length} · Terminados: ${Lr.filter(a => a.estado === "fin").length} · Total: ${Lr.length}`;
+    $("d-rows").innerHTML = Lr.map(a => `<tr class="al${offline(a) && a.estado !== "fin" ? " off" : ""}" data-id="${esc(a.id)}"><td>${esc(a.nombre || "")}</td><td>${esc((a.grupo || "").replace("Grupo ", "G"))}</td><td><span class="chip ${esc(a.estado)}">${esc(EST[a.estado] || a.estado)}</span></td><td>${a.completadas || 0}/${N}</td><td>${a.primera || 0}</td><td>${"❤".repeat(Math.max(0, a.vidas || 0))}</td></tr>`).join("");
+    $("d-empty").textContent = Lr.length ? "" : "Todavía no hay estudiantes en esta sesión.";
+    document.querySelectorAll("#d-rows tr.al").forEach(tr => tr.onclick = () => detalle(tr.dataset.id));
+    // posiciones sobre el mapa 2.5D (nx, ny normalizados); compatibilidad con el modo clásico (x/34, y/28)
+    $("mapa").querySelectorAll(".pt").forEach(e => e.remove());
+    if (SES.niveles[D.ses]) Lr.forEach(a => {
+      const nx = a.nx != null ? a.nx : (a.x || 0) / 34, ny = a.ny != null ? a.ny : (a.y || 0) / 28;
+      const e = document.createElement("div"); e.className = `pt ${a.estado || ""}${offline(a) && a.estado !== "fin" ? " off" : ""}${D.sel === a.id ? " sel" : ""}`; e.dataset.id = a.id;
+      const nm = (a.nombre || "").split(" "); e.innerHTML = `<b>${esc(nm[0] + " " + (nm[1] || "").charAt(0))}</b><i></i>`;
+      e.style.left = (nx * 100).toFixed(2) + "%"; e.style.top = (ny * 100).toFixed(2) + "%"; e.onclick = () => detalle(a.id); $("mapa").appendChild(e);
+    });
+  }
+  function detalle(id) {
+    const a = D.alumnos.find(x => x.id === id); if (!a) return; D.sel = id; const A = D.A, zmap = {}; (a.zonas || []).forEach(z => zmap[z.id] = z);
+    $("det-t").textContent = `${a.nombre} · ${a.grupo}`;
+    let h = `<p><span class="chip ${esc(a.estado)}">${esc(EST[a.estado] || a.estado)}</span> · última actividad: ${new Date(a.ts).toLocaleTimeString("es-ES")}</p>
+      <p>Completadas: <strong>${a.completadas || 0}</strong> · a la primera: <strong>${a.primera || 0}</strong> · vidas: ${a.vidas} · vidas extra: ${a.vidasExtra || 0} · vidas perdidas: ${a.vidasPerdidas || 0} · recorrido: ${a.recorrido || 1} · pistas: ${a.pistas || 0} · Sala de la Carta ${a.abierto ? "abierta" : "cerrada"}</p><h3>Preguntas</h3><table>`;
+    (A ? A.zonas : (a.zonas || [])).forEach(z => { const s = zmap[z.id] || {}; h += `<tr><td><strong>${esc(z.nombre || z.id)}</strong><br><span class="sub">${esc(z.saber || "")}</span></td><td>${s.estado === "ok" ? (s.primero ? "★ a la primera" : "✓ resuelta") : "pendiente"}</td><td>${s.intentos || 0}${s.pistas ? ` · ${s.pistas} pista(s)` : ""}</td><td>${(s.hist || []).map(x => `${x.c ? "✓" : "✗"} ${esc(x.e)}`).join("<br>") || "—"}</td></tr>`; });
+    h += `</table><h3>Sala de la Carta</h3>`; const om = {}; (a.oraculo || []).forEach(o => om[o.id] = o.r);
+    ((A && A.oraculo && A.oraculo.preguntas) || []).forEach((q, i) => { h += `<p><strong>${i + 1}. ${esc(q.titulo)}</strong><br>${esc(om[q.id] || "—").replace(/\n/g, "<br>")}</p>`; });
+    if (a.valoracion) h += `<h3>La valoración del Faro</h3><p>${esc(a.valoracion.global)}</p>` + a.valoracion.detalle.map((d, i) => `<p><strong>${i + 1}. ${esc(d.titulo)}</strong></p><ul>${d.pos.map(x => `<li class="p">✔ ${esc(x)}</li>`).join("")}${d.err.map(x => `<li class="e">✖ ${esc(x)}</li>`).join("")}${d.mej.map(x => `<li class="m">➜ ${esc(x)}</li>`).join("")}</ul>`).join("");
+    $("det-b").innerHTML = h; $("m-det").classList.add("on"); pintar();
+  }
+  $("det-x").onclick = () => { $("m-det").classList.remove("on"); D.sel = null; pintar(); };
+  async function poll() {
+    if (!ENDPOINT) { $("d-status").textContent = "Sin servidor configurado (config.json)."; return; }
+    try { const j = await api({ accion: "vivo", sesion: D.ses });
+      if (!j.ok) { $("d-status").textContent = j.error === "clave" ? "Clave incorrecta." : "Error del servidor: " + (j.error || ""); return; }
+      D.alumnos = j.alumnos || []; $("d-status").textContent = "Actualizado " + new Date().toLocaleTimeString("es-ES"); pintar();
+      if (D.sel && $("m-det").classList.contains("on")) detalle(D.sel);
+    } catch (e) { $("d-status").textContent = "Sin conexión con la hoja. Reintentando…"; }
+  }
+  // control de acceso (mismas acciones que el panel original)
+  function pintarAcceso(j) {
+    const a = j.acceso || {}; let h;
+    if (j.abierta) h = `🔓 Abierta hasta ${fFecha(a.hasta)}` + (a.codigo ? ` · Código: <span class="codigo">${esc(a.codigo)}</span>` : " · sin código");
+    else if (a.modo === "programada" && a.desde > Date.now()) h = `📅 Programada: ${fFecha(a.desde)} → ${fFecha(a.hasta)}` + (a.codigo ? ` · Código: <span class="codigo">${esc(a.codigo)}</span>` : "");
+    else h = "🔒 Cerrada";
+    $("d-acc").innerHTML = "Acceso: " + h;
+  }
+  const acceso = async p => { try { const j = await api(Object.assign({ accion: "acceso", sesion: D.ses }, p)); if (j.ok) pintarAcceso(j); else $("d-status").textContent = "No se ha podido cambiar el acceso."; } catch (e) { $("d-status").textContent = "Sin conexión con la hoja."; } };
+  const verAcceso = async () => { if (!ENDPOINT) return; try { const j = await api({ accion: "verAcceso", sesion: D.ses }); if (j.ok) pintarAcceso(j); } catch (e) {} };
+  $("d-open").onclick = () => acceso({ modo: "abrir", horas: 4 });
+  $("d-close").onclick = () => { if (confirm("¿Cerrar la sesión? El alumnado que esté jugando quedará bloqueado (su progreso se guarda).")) acceso({ modo: "cerrar" }); };
+  $("d-prog").onclick = () => { const pad = d => new Date(d.getTime() - d.getTimezoneOffset() * 60000).toISOString().slice(0, 16), now = new Date();
+    $("p-ses").innerHTML = SES.sesiones.map(a => `<label style="margin-right:6px"><input type="checkbox" value="${a.numSesion}"${a.numSesion === D.ses ? " checked" : ""}> S${a.numSesion}</label>`).join("");
+    $("p-desde").value = pad(now); $("p-hasta").value = pad(new Date(now.getTime() + 7 * 86400000)); $("m-prog").classList.add("on"); };
+  $("p-cancel").onclick = () => $("m-prog").classList.remove("on");
+  $("p-save").onclick = async () => { const d = new Date($("p-desde").value).getTime(), h = new Date($("p-hasta").value).getTime(); if (!(h > d)) { $("p-status").textContent = "La fecha de cierre debe ser posterior."; return; }
+    const s = [...document.querySelectorAll("#p-ses input:checked")].map(i => i.value); if (!s.length) { $("p-status").textContent = "Marca al menos una sesión."; return; }
+    await acceso({ modo: "programar", desde: d, hasta: h, sesiones: s.join(","), conCodigo: $("p-cod").checked ? "1" : "0" }); $("m-prog").classList.remove("on"); };
+  $("d-ses").onchange = async e => { D.ses = +e.target.value; D.sel = null; await cargarSesion(); poll(); verAcceso(); };
+  $("d-grupo").onchange = e => { try { sessionStorage.setItem("oracle:grupo", e.target.value); } catch (_) {} pintar(); };
+  const irClasico = (h) => { try { sessionStorage.setItem("oracle:nav", "1"); } catch (e) {} location.href = "../index.html#" + h; };
+  $("d-clasico").onclick = () => irClasico("s=" + D.ses + "&modo=oraculo");
+  $("d-salir").onclick = () => { try { sessionStorage.removeItem("oracle:clave"); } catch (e) {} irClasico(""); };
+  $("d-entrar").onclick = () => { try { sessionStorage.setItem("oracle:clave", clave()); } catch (e) {} poll(); verAcceso(); };
+  await cargarSesion(); if (clave()) { poll(); verAcceso(); }
+  setInterval(() => clave() && poll(), cfg.intervaloTorre || 8000); setInterval(() => clave() && verAcceso(), 60000);
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+{
+ "personajes": [
+  {
+   "id": "exploradora",
+   "nombre": "Exploradora",
+   "archivo": "recursos/personajes/exploradora.webp",
+   "escala": 0.96,
+   "figura": 320,
+   "pie": 388
+  },
+  {
+   "id": "mago",
+   "nombre": "Mago",
+   "archivo": "recursos/personajes/mago.webp",
+   "escala": 1.0,
+   "figura": 320,
+   "pie": 388
+  },
+  {
+   "id": "guardian",
+   "nombre": "Guardián",
+   "archivo": "recursos/personajes/guardian.webp",
+   "escala": 1.08,
+   "figura": 320,
+   "pie": 388
+  },
+  {
+   "id": "inventora",
+   "nombre": "Inventora",
+   "archivo": "recursos/personajes/inventora.webp",
+   "escala": 0.97,
+   "figura": 320,
+   "pie": 388
+  }
+ ]
+}
