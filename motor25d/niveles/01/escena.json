@@ -1668,5 +1668,26 @@
   "participio": "encendido",
   "articulo": "el"
  },
- "publicado": true
+ "publicado": true,
+ "secuenciaFinal": {
+  "tipo": "despertar",
+  "color": "#ffe9a8",
+  "brillo": "#f2c14e",
+  "camara": {
+   "vista": 12,
+   "dur": 9
+  },
+  "filtroInicio": "saturate(.1) brightness(.72)",
+  "filtro": "saturate(1.45) brightness(1.18)",
+  "textoCarta": "¡La Carta del Despertar brilla en tu mano!",
+  "textos": [
+   "Los dados que encendiste laten a la vez y el gris empieza a resquebrajarse.",
+   "El color vuelve a la plaza: primero en los pedestales, después en los tejados, los estandartes y el cielo.",
+   "Las Seis Tribus de Ludeia abren los ojos. Los primeros Durmientes despiertan y te miran como a uno de los suyos.",
+   "Ludovica, la Guardiana del Dado, sonríe: «Has prendido la primera chispa. El Faro vuelve a respirar».",
+   "Allá arriba, la brasa del Faro se aviva: la luz del Faro sube al 5 %."
+  ],
+  "fin": "Continuará en la segunda luna…",
+  "anticipo": "Más allá de la plaza, la niebla sigue cerrada. Pronto descubrirás que ninguna partida se gana en solitario…"
+ }
 }

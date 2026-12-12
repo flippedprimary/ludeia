@@ -41,8 +41,16 @@
   $("id-mazo").innerHTML = E.htmlMazo("recursos");
   const volver = () => { try { sessionStorage.setItem("oracle:nav", "1"); } catch (e) {} location.href = "../index.html#menu"; };
   if (q.get("desde") === "portada") { $("id-volver").style.display = "inline"; $("id-volver").onclick = ev => { ev.preventDefault(); volver(); }; }
+  // personaje: fila horizontal en la identificación; se puede cambiar cada vez que se entra
+  const PJ = (await (await fetch("recursos/personajes.json")).json()).personajes;
+  let pjSel = PJ.find(p => p.id === (S.personaje || leer("ludeia25:personaje", "") || E.PERFIL.personaje)) || (q.has("sinintro") ? PJ[0] : null);
+  const pintaPj = () => $("id-pjs").querySelectorAll("button").forEach(b => b.setAttribute("aria-checked", !!pjSel && b.dataset.id === pjSel.id));
+  $("id-pjs").innerHTML = PJ.map(p => `<button type="button" class="pj" role="radio" data-id="${p.id}"><i style="background-image:url(${p.archivo})"></i>${p.nombre}</button>`).join("");
+  $("id-pjs").querySelectorAll("button").forEach(b => b.onclick = () => { pjSel = PJ.find(p => p.id === b.dataset.id); pintaPj(); });
+  pintaPj();
   $("m-id").classList.add("ver");
   await new Promise(r => { $("id-ok").onclick = () => {
+    if (!pjSel) { $("id-info").textContent = "Elige a tu personaje."; return; }
     const n = $("id-nombre").value.trim(), g = $("id-grupo").value;
     if (n.length < 3) { $("id-info").textContent = "Escribe tu nombre y apellidos para comenzar."; return $("id-nombre").focus(); }
     if (!g) { $("id-info").textContent = "Selecciona tu grupo."; return $("id-grupo").focus(); }
@@ -65,8 +73,7 @@
   E.entrar(E.nombreGrupo[0], E.nombreGrupo[1]);
 
   // ── 3. personaje
-  const PJ = (await (await fetch("recursos/personajes.json")).json()).personajes;
-  let elegido = PJ.find(p => p.id === (S.personaje || leer("ludeia25:personaje", ""))) || (q.has("sinintro") ? PJ[0] : null);
+  let elegido = pjSel;
   if (!elegido) {
     $("pjs").innerHTML = PJ.map(p => `<button class="pj" data-id="${p.id}"><i style="background-image:url(${p.archivo})"></i>${p.nombre}</button>`).join("");
     $("m-pj").classList.add("ver");
@@ -137,16 +144,19 @@
     if (!S.fin && !S.oEntrada) { S.oEntrada = Date.now(); E.save(); }
     juego.pausar(true); E.vivo(S.fin ? "fin" : "oraculo", true);
     L.sala.abrir(A, { base: BASE, S, guardar: () => { E.save(); E.vivo("oraculo"); }, alCerrar: () => { juego.pausar(false); E.vivo("mapa", true); },
-      alEntregar: () => { E.save(); }, final: pintarFinal });
+      alEntregar: () => { E._recienEntregada = true; E.save(); }, final: pintarFinal });
   }
   function estadoEnvio(t) { E._ultimo = t; const e = document.getElementById("f-estado"); if (e) e.textContent = t; }
   function iniciarEnvio() { if (E._envio || S.enviado) return; E._envio = true; E.enviar(estadoEnvio); }
   function pintarFinal(raiz, f) {
     // secuencia narrativa especial del nivel (escena.json «secuenciaFinal»), una vez por entrega; no toca el progreso
-    if (lvl && lvl.secuenciaFinal && S.secuenciaVista !== S.fin) {
-      S.secuenciaVista = S.fin; E.save(); iniciarEnvio(); raiz.classList.remove("ver");
-      L.secuencia(lvl.secuenciaFinal, { A, juego, base: BASE, nivel: lvl }).then(() => entrarSala()); return;
+    // solo al conseguir la carta por primera vez (entrega hecha ahora, sin carta previa); nunca al recuperar una partida guardada ni en un nuevo intento
+    const claveSeq = "ludeia25:secuencia:" + A.id;
+    if (lvl && lvl.secuenciaFinal && E._recienEntregada && !leer(claveSeq, null) && !(S.intentosPrevios || []).length) {
+      E._recienEntregada = false; escribir(claveSeq, S.fin); S.secuenciaVista = S.fin; E.save(); iniciarEnvio(); raiz.classList.remove("ver");
+      L.secuencia(lvl.secuenciaFinal, { A, juego, base: BASE, nivel: lvl, E }).then(() => entrarSala()); return;
     }
+    E._recienEntregada = false;
     const m = E.mazo(), p = E.payload();
     raiz.innerHTML = `<div class="card"><div class="et">SALA DE LA CARTA</div><h2>${esc(A.oraculo.tituloFinal || "¡Misión cumplida!")}</h2>
       ${A.carta ? `<div style="text-align:center">${A.cartaImg ? `<img class="cartabig" src="${BASE}/${A.cartaImg}" alt="${esc(A.carta)}">` : ""}Has ganado la <strong>${esc(A.carta)}</strong><br><span class="sub">Luz del Faro: ${A.faro} % · Rango: ${esc(A.rango || "")}</span></div>` : ""}
@@ -170,7 +180,7 @@
   const pintaSonido = () => $("b-sonido").style.opacity = leer("ludeia25:mudo", 0) ? .45 : 1; pintaSonido();
   $("b-sonido").onclick = () => { escribir("ludeia25:mudo", leer("ludeia25:mudo", 0) ? 0 : 1); pintaSonido(); };
   $("b-reiniciar").textContent = "Cambiar de personaje";
-  $("b-reiniciar").onclick = () => { S.personaje = null; E.save(); try { localStorage.removeItem("ludeia25:personaje"); } catch (e) {} location.reload(); };
+  $("b-reiniciar").onclick = () => { guardar(); location.reload(); };   // al volver a entrar, la fila de personajes permite elegir otro (se conserva el progreso)
   $("s-calidad").onchange = e => { escribir("ludeia25:calidad", e.target.value); location.reload(); };
   setInterval(guardar, 5000); addEventListener("pagehide", guardar);
   // progreso en directo (mismos intervalos que el original)

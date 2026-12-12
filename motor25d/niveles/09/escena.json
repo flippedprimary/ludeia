@@ -1892,7 +1892,9 @@
    60,
    20
   ],
-  "filtro": "grayscale(.95) brightness(.48) contrast(1.12)"
+  "filtro": "grayscale(.95) brightness(.48) contrast(1.12)",
+  "fin": "Continuará en la décima luna…",
+  "anticipo": "Sin Ludovica, el Mapa Maestro yace roto en pedazos. Alguien tendrá que reunirlos…"
  },
  "mision": "Responde a las preguntas de los ocho senderos. Con cuatro respuestas correctas, aunque no sean a la primera, se abrirá la Sala de la Carta. Los otros cuatro senderos son voluntarios.",
  "victoria": {
