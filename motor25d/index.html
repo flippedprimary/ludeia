@@ -32,7 +32,7 @@ button:hover{background:#3f4a78}button.prim{background:var(--gold);color:#2a1f05
 .modal.ver{display:flex}.modal .caja{max-width:520px;padding:18px 20px}
 .modal h2{margin:.1em 0 .4em;color:var(--gold);font-family:Georgia,serif}
 .nota{font-size:13px;color:#c9cbe6}
-.pj{display:flex;flex-direction:column;align-items:center;gap:6px;padding:10px}.pj i{width:96px;height:120px;background-repeat:no-repeat;background-size:300% 300%;background-position:0 0}
+.pjs-fila{display:flex;flex-wrap:nowrap;gap:8px;overflow-x:auto;padding:2px 0 6px}.pjs-fila .pj{flex:1 1 0;min-width:76px;padding:6px 4px;font-size:13px}.pjs-fila .pj i{width:64px;height:80px}.pj[aria-checked=true]{outline:3px solid #f2c14e;background:#3a2f12}.pj{display:flex;flex-direction:column;align-items:center;gap:6px;padding:10px}.pj i{width:96px;height:120px;background-repeat:no-repeat;background-size:300% 300%;background-position:0 0}
 #reto-o button{text-align:left}.fb{padding:8px 10px;border-radius:8px;margin:6px 0}.fb.ok{background:#2d5a3c}.fb.bad{background:#5a2d2d}#hud-vidas{color:#ff7a8a;margin-left:6px}
 .faro-bar{display:flex;align-items:center;gap:10px;font-weight:bold}.faro-bar .bar{flex:1;height:12px;background:#14152b;border:1px solid #4a3f8a;border-radius:8px;overflow:hidden}.faro-bar .bar i{display:block;height:100%;background:linear-gradient(90deg,#f2c14e,#fff1c2)}
 .cartas{display:grid;grid-template-columns:repeat(auto-fill,minmax(44px,1fr));gap:6px}.carta{aspect-ratio:2/3;border-radius:6px;border:1px solid #f2c14e55;background:#14152b center/cover;display:flex;align-items:center;justify-content:center;position:relative;color:#888}.carta small{position:absolute;bottom:2px;right:4px;font-size:10px;color:#fff}.carta.ok{border-color:#f2c14e}#reto-o button.mal{border-color:#e05a5a}#reto-o button.bien{border-color:#5ad07a;background:#2d5a3c}
@@ -79,6 +79,8 @@ kbd{background:#0006;border:1px solid #fff4;border-radius:4px;padding:1px 5px;fo
   <div id="id-narr"></div>
   <p><label>Nombre y apellidos<br><input id="id-nombre" autocomplete="name" style="width:100%;font:inherit;padding:10px;border-radius:10px;border:2px solid #f2c14e66;background:#0d0f22;color:#fff"></label></p>
   <p><label>Grupo<br><select id="id-grupo" style="width:100%;font:inherit;padding:10px;border-radius:10px;background:#0d0f22;color:#fff;border:2px solid #f2c14e66"><option value="">Selecciona tu grupo</option></select></label></p>
+  <p style="margin-bottom:4px">Elige a tu personaje</p>
+  <div id="id-pjs" class="pjs-fila" role="radiogroup" aria-label="Personaje"></div>
   <p class="nota" id="id-info"></p>
   <p><button class="prim" id="id-ok">Comenzar la partida</button></p>
   <div id="id-mazo" class="mazo"></div>
@@ -95,7 +97,7 @@ kbd{background:#0006;border:1px solid #fff4;border-radius:4px;padding:1px 5px;fo
 
 <div id="m-pj" class="modal"><div class="caja" style="max-width:760px">
   <h2>Elige a tu personaje</h2>
-  <div id="pjs" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px"></div>
+  <div id="pjs" class="pjs-fila"></div>
 </div></div>
 
 <div id="m-abierta" class="modal"><div class="caja">
@@ -104,18 +106,18 @@ kbd{background:#0006;border:1px solid #fff4;border-radius:4px;padding:1px 5px;fo
   <p><button class="prim" data-cerrar>Entendido</button></p>
 </div></div>
 
-<script src="js/vendor/pixi.min.js?v=f86ab88b"></script>
-<script src="js/colision.js?v=f86ab88b"></script>
-<script src="js/teselas.js?v=f86ab88b"></script>
-<script src="js/grisalla.js?v=f86ab88b"></script>
-<script src="js/sala.js?v=f86ab88b"></script>
-<script src="js/efectos.js?v=f86ab88b"></script>
-<script src="js/personaje.js?v=f86ab88b"></script>
-<script src="js/controles.js?v=f86ab88b"></script>
-<script src="js/motor.js?v=f86ab88b"></script>
-<script src="js/vendor/jspdf.umd.min.js?v=f86ab88b" defer></script>
-<script src="js/educativo.js?v=f86ab88b"></script>
-<script src="js/secuencia.js?v=f86ab88b"></script>
-<script src="js/partida.js?v=f86ab88b"></script>
+<script src="js/vendor/pixi.min.js?v=b84b0e13"></script>
+<script src="js/colision.js?v=b84b0e13"></script>
+<script src="js/teselas.js?v=b84b0e13"></script>
+<script src="js/grisalla.js?v=b84b0e13"></script>
+<script src="js/sala.js?v=b84b0e13"></script>
+<script src="js/efectos.js?v=b84b0e13"></script>
+<script src="js/personaje.js?v=b84b0e13"></script>
+<script src="js/controles.js?v=b84b0e13"></script>
+<script src="js/motor.js?v=b84b0e13"></script>
+<script src="js/vendor/jspdf.umd.min.js?v=b84b0e13" defer></script>
+<script src="js/educativo.js?v=b84b0e13"></script>
+<script src="js/secuencia.js?v=b84b0e13"></script>
+<script src="js/partida.js?v=b84b0e13"></script>
 </body>
 </html>
