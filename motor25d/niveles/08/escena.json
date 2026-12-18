@@ -1,0 +1,1716 @@
+{
+ "personaje": {
+  "altura": 360,
+  "radio": 46,
+  "velocidad": 640
+ },
+ "camara": {
+  "vistaAlturas": 6.5,
+  "vistaMin": 4,
+  "vistaMax": 14,
+  "suavizado": 6,
+  "zonaMuerta": [
+   0.12,
+   0.1
+  ]
+ },
+ "aspectoDado": {
+  "apagado": "cristal_simulacion",
+  "encendido": "cristal_simulacion_activo",
+  "ancho": 330,
+  "alturaHalo": 0.9,
+  "escalaHalo": 0.55,
+  "chispas": true,
+  "abrirAlLlegar": true
+ },
+ "efectos": {
+  "encender": [
+   "efecto_anillo",
+   "efecto_chispas"
+  ],
+  "oraculo": "efecto_rayo"
+ },
+ "particulas": [
+  {
+   "tipo": "polvo",
+   "cantidad": 110
+  }
+ ],
+ "_ayuda": "Configuración del nivel en coordenadas del mundo (8192x4608). La edita editor.html; ludeia25.py la publica.",
+ "nombre": "Reino de los Simuladores",
+ "sesion": 8,
+ "mapa": "mapas/08_caverna_simuladores.png",
+ "mapa_hd": "mapas/08_caverna_simuladores_upscayl.png",
+ "inicio": [
+  1421,
+  1802
+ ],
+ "transitable": [
+  {
+   "nombre": "zona0",
+   "exterior": [
+    [
+     7496,
+     1195
+    ],
+    [
+     7241,
+     1195
+    ],
+    [
+     7202,
+     1185
+    ],
+    [
+     7163,
+     1195
+    ],
+    [
+     6957,
+     1195
+    ],
+    [
+     6957,
+     1381
+    ],
+    [
+     7001,
+     1381
+    ],
+    [
+     7006,
+     1391
+    ],
+    [
+     6903,
+     1577
+    ],
+    [
+     6781,
+     1734
+    ],
+    [
+     6600,
+     1915
+    ],
+    [
+     6428,
+     1876
+    ],
+    [
+     6257,
+     1871
+    ],
+    [
+     6203,
+     1807
+    ],
+    [
+     6036,
+     1685
+    ],
+    [
+     5654,
+     1508
+    ],
+    [
+     5590,
+     1498
+    ],
+    [
+     5536,
+     1445
+    ],
+    [
+     5438,
+     1401
+    ],
+    [
+     5536,
+     1151
+    ],
+    [
+     5561,
+     1053
+    ],
+    [
+     5546,
+     989
+    ],
+    [
+     5502,
+     935
+    ],
+    [
+     5184,
+     710
+    ],
+    [
+     5120,
+     695
+    ],
+    [
+     5091,
+     700
+    ],
+    [
+     5022,
+     661
+    ],
+    [
+     4895,
+     632
+    ],
+    [
+     4659,
+     632
+    ],
+    [
+     4581,
+     646
+    ],
+    [
+     4488,
+     681
+    ],
+    [
+     4429,
+     744
+    ],
+    [
+     4365,
+     774
+    ],
+    [
+     4194,
+     906
+    ],
+    [
+     3939,
+     970
+    ],
+    [
+     3880,
+     999
+    ],
+    [
+     3836,
+     1048
+    ],
+    [
+     3729,
+     1214
+    ],
+    [
+     3420,
+     1259
+    ],
+    [
+     2915,
+     1141
+    ],
+    [
+     2876,
+     1141
+    ],
+    [
+     2832,
+     1092
+    ],
+    [
+     2773,
+     1063
+    ],
+    [
+     2685,
+     1038
+    ],
+    [
+     2567,
+     1023
+    ],
+    [
+     2376,
+     1028
+    ],
+    [
+     2288,
+     1043
+    ],
+    [
+     2190,
+     1077
+    ],
+    [
+     2126,
+     1136
+    ],
+    [
+     2126,
+     1161
+    ],
+    [
+     2146,
+     1195
+    ],
+    [
+     2038,
+     1283
+    ],
+    [
+     1877,
+     1552
+    ],
+    [
+     1793,
+     1885
+    ],
+    [
+     1788,
+     1954
+    ],
+    [
+     1759,
+     1949
+    ],
+    [
+     1734,
+     1871
+    ],
+    [
+     1617,
+     1763
+    ],
+    [
+     1617,
+     1543
+    ],
+    [
+     784,
+     1543
+    ],
+    [
+     784,
+     1885
+    ],
+    [
+     1127,
+     1885
+    ],
+    [
+     1352,
+     1924
+    ],
+    [
+     1509,
+     2062
+    ],
+    [
+     1499,
+     2111
+    ],
+    [
+     1524,
+     2150
+    ],
+    [
+     1558,
+     2174
+    ],
+    [
+     1710,
+     2228
+    ],
+    [
+     1862,
+     2248
+    ],
+    [
+     1955,
+     2248
+    ],
+    [
+     1989,
+     2341
+    ],
+    [
+     2259,
+     2561
+    ],
+    [
+     2445,
+     2747
+    ],
+    [
+     2406,
+     2801
+    ],
+    [
+     2406,
+     2830
+    ],
+    [
+     2430,
+     2870
+    ],
+    [
+     2504,
+     2914
+    ],
+    [
+     2616,
+     2948
+    ],
+    [
+     2768,
+     2968
+    ],
+    [
+     2974,
+     2963
+    ],
+    [
+     3155,
+     2923
+    ],
+    [
+     3194,
+     2968
+    ],
+    [
+     3263,
+     2997
+    ],
+    [
+     3621,
+     3041
+    ],
+    [
+     3841,
+     3207
+    ],
+    [
+     3797,
+     3242
+    ],
+    [
+     3778,
+     3276
+    ],
+    [
+     3787,
+     3325
+    ],
+    [
+     3836,
+     3369
+    ],
+    [
+     3929,
+     3408
+    ],
+    [
+     4042,
+     3433
+    ],
+    [
+     4140,
+     3443
+    ],
+    [
+     4346,
+     3438
+    ],
+    [
+     4527,
+     3398
+    ],
+    [
+     4591,
+     3369
+    ],
+    [
+     4640,
+     3325
+    ],
+    [
+     4650,
+     3305
+    ],
+    [
+     4640,
+     3256
+    ],
+    [
+     4571,
+     3203
+    ],
+    [
+     4860,
+     2879
+    ],
+    [
+     4875,
+     2816
+    ],
+    [
+     4870,
+     2781
+    ],
+    [
+     4821,
+     2693
+    ],
+    [
+     4983,
+     2737
+    ],
+    [
+     5228,
+     2747
+    ],
+    [
+     5404,
+     2723
+    ],
+    [
+     5502,
+     2688
+    ],
+    [
+     5566,
+     2649
+    ],
+    [
+     5590,
+     2610
+    ],
+    [
+     5581,
+     2561
+    ],
+    [
+     5527,
+     2512
+    ],
+    [
+     5693,
+     2380
+    ],
+    [
+     5982,
+     2184
+    ],
+    [
+     6041,
+     2115
+    ],
+    [
+     6164,
+     2140
+    ],
+    [
+     6374,
+     2145
+    ],
+    [
+     6492,
+     2130
+    ],
+    [
+     6600,
+     2101
+    ],
+    [
+     6649,
+     2140
+    ],
+    [
+     6712,
+     2155
+    ],
+    [
+     6801,
+     2125
+    ],
+    [
+     7001,
+     1924
+    ],
+    [
+     7188,
+     1685
+    ],
+    [
+     7335,
+     1386
+    ],
+    [
+     7496,
+     1381
+    ]
+   ],
+   "agujeros": [
+    [
+     [
+      4062,
+      3261
+     ],
+     [
+      4091,
+      3237
+     ],
+     [
+      4140,
+      3222
+     ],
+     [
+      4258,
+      3217
+     ],
+     [
+      4336,
+      3237
+     ],
+     [
+      4365,
+      3261
+     ],
+     [
+      4365,
+      3281
+     ],
+     [
+      4336,
+      3305
+     ],
+     [
+      4287,
+      3320
+     ],
+     [
+      4169,
+      3325
+     ],
+     [
+      4091,
+      3305
+     ],
+     [
+      4062,
+      3281
+     ]
+    ],
+    [
+     [
+      2690,
+      2786
+     ],
+     [
+      2719,
+      2762
+     ],
+     [
+      2768,
+      2747
+     ],
+     [
+      2886,
+      2742
+     ],
+     [
+      2964,
+      2762
+     ],
+     [
+      2994,
+      2786
+     ],
+     [
+      2994,
+      2806
+     ],
+     [
+      2964,
+      2830
+     ],
+     [
+      2915,
+      2845
+     ],
+     [
+      2798,
+      2850
+     ],
+     [
+      2719,
+      2830
+     ],
+     [
+      2690,
+      2806
+     ]
+    ],
+    [
+     [
+      4806,
+      2693
+     ],
+     [
+      4816,
+      2693
+     ]
+    ],
+    [
+     [
+      4797,
+      2688
+     ],
+     [
+      4806,
+      2688
+     ]
+    ],
+    [
+     [
+      4777,
+      2679
+     ],
+     [
+      4787,
+      2679
+     ]
+    ],
+    [
+     [
+      5002,
+      2566
+     ],
+     [
+      5032,
+      2542
+     ],
+     [
+      5081,
+      2527
+     ],
+     [
+      5198,
+      2522
+     ],
+     [
+      5277,
+      2542
+     ],
+     [
+      5306,
+      2566
+     ],
+     [
+      5306,
+      2586
+     ],
+     [
+      5277,
+      2610
+     ],
+     [
+      5228,
+      2625
+     ],
+     [
+      5110,
+      2630
+     ],
+     [
+      5032,
+      2610
+     ],
+     [
+      5002,
+      2586
+     ]
+    ],
+    [
+     [
+      1783,
+      2066
+     ],
+     [
+      1813,
+      2042
+     ],
+     [
+      1862,
+      2027
+     ],
+     [
+      1979,
+      2022
+     ],
+     [
+      2058,
+      2042
+     ],
+     [
+      2087,
+      2066
+     ],
+     [
+      2087,
+      2086
+     ],
+     [
+      2058,
+      2111
+     ],
+     [
+      2009,
+      2125
+     ],
+     [
+      1891,
+      2130
+     ],
+     [
+      1813,
+      2111
+     ],
+     [
+      1783,
+      2086
+     ]
+    ],
+    [
+     [
+      6154,
+      1978
+     ],
+     [
+      6222,
+      1944
+     ],
+     [
+      6335,
+      1939
+     ],
+     [
+      6413,
+      1959
+     ],
+     [
+      6438,
+      1978
+     ],
+     [
+      6438,
+      1998
+     ],
+     [
+      6369,
+      2032
+     ],
+     [
+      6252,
+      2037
+     ],
+     [
+      6178,
+      2018
+     ],
+     [
+      6154,
+      1998
+     ]
+    ],
+    [
+     [
+      906,
+      1650
+     ],
+     [
+      931,
+      1616
+     ],
+     [
+      990,
+      1591
+     ],
+     [
+      1132,
+      1582
+     ],
+     [
+      1186,
+      1591
+     ],
+     [
+      1249,
+      1621
+     ],
+     [
+      1264,
+      1636
+     ],
+     [
+      1269,
+      1665
+     ],
+     [
+      1249,
+      1689
+     ],
+     [
+      1186,
+      1719
+     ],
+     [
+      1044,
+      1729
+     ],
+     [
+      931,
+      1694
+     ],
+     [
+      911,
+      1675
+     ]
+    ],
+    [
+     [
+      5027,
+      1479
+     ],
+     [
+      5096,
+      1445
+     ],
+     [
+      5208,
+      1440
+     ],
+     [
+      5287,
+      1459
+     ],
+     [
+      5311,
+      1479
+     ],
+     [
+      5311,
+      1498
+     ],
+     [
+      5242,
+      1533
+     ],
+     [
+      5125,
+      1538
+     ],
+     [
+      5051,
+      1518
+     ],
+     [
+      5027,
+      1498
+     ]
+    ],
+    [
+     [
+      2366,
+      1126
+     ],
+     [
+      2425,
+      1092
+     ],
+     [
+      2543,
+      1087
+     ],
+     [
+      2611,
+      1107
+     ],
+     [
+      2631,
+      1136
+     ],
+     [
+      2572,
+      1170
+     ],
+     [
+      2455,
+      1175
+     ],
+     [
+      2386,
+      1156
+     ]
+    ],
+    [
+     [
+      5840,
+      1924
+     ],
+     [
+      5507,
+      2150
+     ],
+     [
+      5267,
+      2341
+     ],
+     [
+      5223,
+      2385
+     ],
+     [
+      5193,
+      2444
+     ],
+     [
+      5081,
+      2444
+     ],
+     [
+      4929,
+      2463
+     ],
+     [
+      4816,
+      2497
+     ],
+     [
+      4762,
+      2527
+     ],
+     [
+      4728,
+      2561
+     ],
+     [
+      4718,
+      2610
+     ],
+     [
+      4743,
+      2649
+     ],
+     [
+      4777,
+      2674
+     ],
+     [
+      4694,
+      2674
+     ],
+     [
+      4640,
+      2698
+     ],
+     [
+      4316,
+      3046
+     ],
+     [
+      4282,
+      3139
+     ],
+     [
+      4081,
+      3149
+     ],
+     [
+      4052,
+      3144
+     ],
+     [
+      4067,
+      3085
+     ],
+     [
+      4037,
+      2997
+     ],
+     [
+      3738,
+      2767
+     ],
+     [
+      3665,
+      2747
+     ],
+     [
+      3312,
+      2703
+     ],
+     [
+      3248,
+      2708
+     ],
+     [
+      3194,
+      2728
+     ],
+     [
+      3092,
+      2688
+     ],
+     [
+      2974,
+      2669
+     ],
+     [
+      2719,
+      2669
+     ],
+     [
+      2690,
+      2581
+     ],
+     [
+      2425,
+      2316
+     ],
+     [
+      2268,
+      2194
+     ],
+     [
+      2313,
+      2174
+     ],
+     [
+      2362,
+      2130
+     ],
+     [
+      2371,
+      2081
+     ],
+     [
+      2352,
+      2047
+     ],
+     [
+      2249,
+      1988
+     ],
+     [
+      2082,
+      1949
+     ],
+     [
+      2151,
+      1660
+     ],
+     [
+      2254,
+      1489
+     ],
+     [
+      2420,
+      1352
+     ],
+     [
+      2450,
+      1278
+     ],
+     [
+      2567,
+      1278
+     ],
+     [
+      2719,
+      1254
+     ],
+     [
+      2734,
+      1347
+     ],
+     [
+      2803,
+      1415
+     ],
+     [
+      3381,
+      1552
+     ],
+     [
+      3454,
+      1557
+     ],
+     [
+      3846,
+      1494
+     ],
+     [
+      3910,
+      1464
+     ],
+     [
+      3939,
+      1435
+     ],
+     [
+      4062,
+      1244
+     ],
+     [
+      4326,
+      1170
+     ],
+     [
+      4547,
+      1009
+     ],
+     [
+      4601,
+      945
+     ],
+     [
+      4615,
+      847
+     ],
+     [
+      4713,
+      862
+     ],
+     [
+      4841,
+      862
+     ],
+     [
+      4958,
+      842
+     ],
+     [
+      4978,
+      847
+     ],
+     [
+      4988,
+      906
+     ],
+     [
+      5032,
+      960
+     ],
+     [
+      5238,
+      1107
+     ],
+     [
+      5174,
+      1288
+     ],
+     [
+      5179,
+      1366
+     ],
+     [
+      4973,
+      1386
+     ],
+     [
+      4826,
+      1430
+     ],
+     [
+      4787,
+      1454
+     ],
+     [
+      4757,
+      1494
+     ],
+     [
+      4757,
+      1518
+     ],
+     [
+      4777,
+      1552
+     ],
+     [
+      4851,
+      1596
+     ],
+     [
+      5037,
+      1640
+     ],
+     [
+      5247,
+      1645
+     ],
+     [
+      5438,
+      1611
+     ],
+     [
+      5453,
+      1704
+     ],
+     [
+      5497,
+      1758
+     ]
+    ],
+    [
+     [
+      4655,
+      720
+     ],
+     [
+      4679,
+      695
+     ],
+     [
+      4708,
+      686
+     ],
+     [
+      4816,
+      681
+     ],
+     [
+      4875,
+      695
+     ],
+     [
+      4895,
+      710
+     ],
+     [
+      4900,
+      730
+     ],
+     [
+      4875,
+      754
+     ],
+     [
+      4846,
+      764
+     ],
+     [
+      4738,
+      769
+     ],
+     [
+      4679,
+      754
+     ],
+     [
+      4659,
+      739
+     ]
+    ]
+   ]
+  }
+ ],
+ "dados": [
+  {
+   "id": "Z1",
+   "x": 1935,
+   "y": 2185,
+   "radio": 420,
+   "desplazamiento": [
+    0,
+    -73
+   ],
+   "elemento": "cristal_simulacion",
+   "elementoActivo": "cristal_simulacion_activo",
+   "color": "#8fd8ff"
+  },
+  {
+   "id": "Z2",
+   "x": 2499,
+   "y": 1226,
+   "radio": 420,
+   "desplazamiento": [
+    0,
+    -62
+   ],
+   "elemento": "cristal_simulacion",
+   "elementoActivo": "cristal_simulacion_activo",
+   "color": "#8fd8ff"
+  },
+  {
+   "id": "Z3",
+   "x": 2842,
+   "y": 2905,
+   "radio": 420,
+   "desplazamiento": [
+    0,
+    -73
+   ],
+   "elemento": "cristal_simulacion",
+   "elementoActivo": "cristal_simulacion_activo",
+   "color": "#8fd8ff"
+  },
+  {
+   "id": "Z4",
+   "x": 4777,
+   "y": 814,
+   "radio": 420,
+   "desplazamiento": [
+    0,
+    -57
+   ],
+   "elemento": "cristal_simulacion",
+   "elementoActivo": "cristal_simulacion_activo",
+   "color": "#8fd8ff"
+  },
+  {
+   "id": "Z5",
+   "x": 4214,
+   "y": 3380,
+   "radio": 420,
+   "desplazamiento": [
+    0,
+    -73
+   ],
+   "elemento": "cristal_simulacion",
+   "elementoActivo": "cristal_simulacion_activo",
+   "color": "#8fd8ff"
+  },
+  {
+   "id": "Z6",
+   "x": 5169,
+   "y": 1589,
+   "radio": 420,
+   "desplazamiento": [
+    0,
+    -66
+   ],
+   "elemento": "cristal_simulacion",
+   "elementoActivo": "cristal_simulacion_activo",
+   "color": "#8fd8ff"
+  },
+  {
+   "id": "Z7",
+   "x": 5154,
+   "y": 2684,
+   "radio": 420,
+   "desplazamiento": [
+    0,
+    -73
+   ],
+   "elemento": "cristal_simulacion",
+   "elementoActivo": "cristal_simulacion_activo",
+   "color": "#8fd8ff"
+  },
+  {
+   "id": "Z8",
+   "x": 6296,
+   "y": 2089,
+   "radio": 420,
+   "desplazamiento": [
+    0,
+    -66
+   ],
+   "elemento": "cristal_simulacion_reto",
+   "elementoActivo": "cristal_simulacion_reto_activo",
+   "color": "#ffd27a"
+  }
+ ],
+ "oraculo": {
+  "puerta": [
+   7202,
+   979
+  ],
+  "zona": [
+   [
+    7006,
+    1224
+   ],
+   [
+    7423,
+    1224
+   ],
+   [
+    7423,
+    1303
+   ],
+   [
+    7006,
+    1303
+   ]
+  ]
+ },
+ "objetos": [
+  {
+   "elemento": "panel_simulador",
+   "activo": "panel_simulador_activo",
+   "activar": "oraculo",
+   "x": 1088,
+   "y": 1689,
+   "ancho": 392,
+   "radio": 460,
+   "solido": [
+    150,
+    50
+   ],
+   "interaccion": {
+    "titulo": "El Panel del Simulador",
+    "texto": [
+     "La Caverna guarda simuladores capaces de recrear cualquier situación: un río contaminado, una ciudad sin energía, una misión a otro planeta.",
+     "Quien entrena aquí aprende a enfrentarse a lo complejo antes de que ocurra de verdad. En el fondo de la caverna se oye la respiración de la Grisalla: está cerca.",
+     "Activa cuatro cristales de simulación para que se abra la cámara final; los otros cuatro son voluntarios. El cristal con estrella es el reto."
+    ]
+   }
+  },
+  {
+   "elemento": "puerta_caverna_cerrada",
+   "activo": "puerta_caverna_abierta",
+   "activar": "oraculo",
+   "fondo": true,
+   "x": 7202,
+   "y": 1234,
+   "ancho": 563
+  },
+  {
+   "elemento": "efecto_rayo",
+   "activar": "progreso:8",
+   "oculto": true,
+   "sinEfecto": true,
+   "x": 4091,
+   "y": 2155,
+   "ancho": 300
+  }
+ ],
+ "recortes": [],
+ "luces": [
+  {
+   "x": 7202,
+   "y": 979,
+   "r": 460,
+   "color": "#ffe2a0",
+   "parpadeo": 0.15
+  },
+  {
+   "x": 4091,
+   "y": 2155,
+   "r": 460,
+   "color": "#9fd9ff",
+   "parpadeo": 0.15
+  },
+  {
+   "x": 735,
+   "y": 881,
+   "r": 460,
+   "color": "#9fd9ff",
+   "parpadeo": 0.15
+  },
+  {
+   "x": 7643,
+   "y": 3036,
+   "r": 460,
+   "color": "#c9a7ff",
+   "parpadeo": 0.15
+  }
+ ],
+ "agua": [],
+ "descubrimientos": [
+  {
+   "id": "camara",
+   "zona": [
+    6663,
+    1175,
+    980,
+    539
+   ],
+   "foco": [
+    7202,
+    930
+   ],
+   "vista": 7,
+   "titulo": "La cámara final"
+  }
+ ],
+ "grisalla": {
+  "modo": "color",
+  "recuperar": false,
+  "saturacion": 0.0,
+  "oscuridad": 0.62,
+  "niebla": 0.0,
+  "zonas": []
+ },
+ "vocabulario": {
+  "singular": "cristal",
+  "plural": "cristales",
+  "participio": "activado",
+  "articulo": "el"
+ },
+ "secuenciaFinal": {
+  "tipo": "despertar",
+  "color": "#ffe08a",
+  "brillo": "#f2c14e",
+  "camara": {
+   "foco": [
+    4091,
+    2106
+   ],
+   "vista": 12,
+   "dur": 9
+  },
+  "filtroInicio": "brightness(.8) saturate(.8)",
+  "filtro": "brightness(1.15) saturate(1.3)",
+  "textoCarta": "¡La Carta del Simulador brilla en tu mano!",
+  "textos": [
+   "Los ocho cristales se activan y la caverna se llena de mundos posibles.",
+   "Quien entrena aquí aprende a enfrentarse a lo complejo antes de que ocurra de verdad.",
+   "Pero en lo más hondo, la respiración de la Grisalla se acelera. Está muy cerca.",
+   "La luz del Faro sube al 55 %."
+  ],
+  "fin": "Continuará en la novena luna…",
+  "anticipo": "Al salir de la caverna te espera un jardín vivo… y un templo que guarda el Mapa Maestro.",
+  "pasos": [
+   {
+    "fondo": "#0b0a18cc"
+   },
+   {
+    "carta": true,
+    "brillo": "#f2c14e",
+    "sonido": "final",
+    "texto": "¡La Carta del Simulador brilla en tu mano!",
+    "ms": 2800
+   },
+   {
+    "particulas": 26,
+    "color": "#ffe08a"
+   },
+   {
+    "ocultarCarta": true
+   },
+   {
+    "fondo": "transparent"
+   },
+   {
+    "camara": {
+     "foco": [
+      4091,
+      2106
+     ],
+     "vista": 12,
+     "dur": 9
+    }
+   },
+   {
+    "filtro": "brightness(.8) saturate(.8)",
+    "ms": 0
+   },
+   {
+    "espera": 300
+   },
+   {
+    "color": true
+   },
+   {
+    "filtro": "brightness(1.15) saturate(1.3)",
+    "ms": 4500
+   },
+   {
+    "particulas": 40,
+    "color": "#ffe08a"
+   },
+   {
+    "destello": 0.55
+   },
+   {
+    "sonido": "apertura"
+   },
+   {
+    "texto": "Los ocho cristales se activan y la caverna se llena de mundos posibles.",
+    "ms": 3400
+   },
+   {
+    "texto": "Quien entrena aquí aprende a enfrentarse a lo complejo antes de que ocurra de verdad.",
+    "ms": 3400
+   },
+   {
+    "fondo": "#07060fcc"
+   },
+   {
+    "espera": 400
+   },
+   {
+    "fondo": "linear-gradient(rgba(7,6,15,0.85),rgba(7,6,15,0.85)), url(recursos/secuencias/08_ojos.webp) center/cover no-repeat"
+   },
+   {
+    "espera": 250
+   },
+   {
+    "fondo": "linear-gradient(rgba(7,6,15,0.6),rgba(7,6,15,0.6)), url(recursos/secuencias/08_ojos.webp) center/cover no-repeat"
+   },
+   {
+    "espera": 250
+   },
+   {
+    "fondo": "linear-gradient(rgba(7,6,15,0.3),rgba(7,6,15,0.3)), url(recursos/secuencias/08_ojos.webp) center/cover no-repeat"
+   },
+   {
+    "espera": 250
+   },
+   {
+    "fondo": "linear-gradient(rgba(7,6,15,0.1),rgba(7,6,15,0.1)), url(recursos/secuencias/08_ojos.webp) center/cover no-repeat",
+    "sonido": "fallo"
+   },
+   {
+    "texto": "Pero en lo más hondo, la respiración de la Grisalla se acelera. Está muy cerca.",
+    "ms": 4200
+   },
+   {
+    "fondo": "linear-gradient(rgba(7,6,15,0.45),rgba(7,6,15,0.45)), url(recursos/secuencias/08_ojos.webp) center/cover no-repeat"
+   },
+   {
+    "espera": 250
+   },
+   {
+    "fondo": "linear-gradient(rgba(7,6,15,0.8),rgba(7,6,15,0.8)), url(recursos/secuencias/08_ojos.webp) center/cover no-repeat"
+   },
+   {
+    "espera": 250
+   },
+   {
+    "fondo": "#0b0a18c4"
+   },
+   {
+    "texto": "La luz del Faro sube al 55 %.",
+    "ms": 3000
+   },
+   {
+    "faro": "auto",
+    "sonido": "acierto"
+   },
+   {
+    "rango": true
+   },
+   {
+    "mazo": true
+   },
+   {
+    "fin": "Continuará en la novena luna…",
+    "anticipo": "Al salir de la caverna te espera un jardín vivo… y un templo que guarda el Mapa Maestro."
+   }
+  ]
+ },
+ "mision": "Responde a las preguntas de los ocho cristales. Con cuatro cristales activados se abrirá la puerta de la Sala de la Carta; los otros cuatro son voluntarios y puedes seguir para completar la Caverna de los Simuladores.",
+ "victoria": {
+  "titulo": "¡Has activado los ocho cristales!",
+  "foco": [
+   4091,
+   2155
+  ],
+  "vista": 8
+ },
+ "publicado": true
+}
