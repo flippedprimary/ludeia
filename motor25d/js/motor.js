@@ -81,7 +81,7 @@
     const dados = nivel.dados.map((d, i) => {
       const c = new PIXI.Container(); c.position.set(d.x, d.y); c.zIndex = d.y + 1;
       const halo = new PIXI.Sprite(texHalo); halo.anchor.set(.5); halo.scale.set(3.2); halo.blendMode = "add"; halo.alpha = 0;
-      // aspecto del punto de interacción: aspectoDado {apagado, encendido, ancho, tinteApagado?, desplazamiento?, alturaHalo?}; cada dado puede fijar «elemento» (mismo recurso con tinte apagado) y «color»
+      // aspecto del punto de interacción: aspectoDado {apagado, encendido, ancho, tinteApagado?, desplazamiento?, alturaHalo?}; cada dado puede fijar «elemento» (mismo recurso con tinte apagado, o su propio estado inicial), «elementoActivo» (estado activado propio) y «color»
       const AD = nivel.aspectoDado, nomA = d.elemento || (AD && AD.apagado), arte = AD && pieza(nomA);
       const sp = new PIXI.Sprite(arte || texD[0]);
       if (arte) { anclar(sp, nomA); sp.scale.set(AD.ancho / EL.piezas[nomA].w); c.position.y += AD.ancho * 0.05; halo.scale.set(AD.ancho / 40 * (AD.escalaHalo || 1)); halo.y = -AD.ancho * (AD.alturaHalo || 0.55);
@@ -131,7 +131,8 @@
         const A = o.activar || "";
         const a = A === "oraculo" ? oraculoAbierto : /^Z/.test(A) ? !!(dados.find(d => d.id === A) || {}).on : /^progreso:/.test(A) ? n >= +A.split(":")[1] : false;
         if (!a || o.on) return;
-        o.on = true; if (o.activo && pieza(o.activo)) { o.s.texture = pieza(o.activo); o.s.scale.set((o.ancho || EL.piezas[o.activo].w) / EL.piezas[o.activo].w); }
+        o.on = true; if (o.ocultarAlActivar) { const s0 = o.s, t0 = performance.now(); const f = () => { const k = (performance.now() - t0) / 900; s0.alpha = Math.max(0, 1 - k); if (k < 1) requestAnimationFrame(f); else s0.visible = false; }; f(); }   // p. ej. la niebla del espejo que se disipa
+        if (o.activo && pieza(o.activo)) { o.s.texture = pieza(o.activo); o.s.scale.set((o.ancho || EL.piezas[o.activo].w) / EL.piezas[o.activo].w); }
         if (!o.sinEfecto) estallido(o.x, o.y - (o.ancho || 200) * .4);
       });
     }
@@ -194,7 +195,7 @@
 
     function encenderDado(id, instantaneo) {
       const d = dados.find(x => x.id === id); if (!d || d.on) return;
-      d.on = true; d.sp.texture = d.arte ? pieza(d.elemento || nivel.aspectoDado.encendido) : texD[1]; d.sp.tint = 0xffffff; d.t0 = instantaneo ? -10 : 0;
+      d.on = true; d.sp.texture = d.arte ? pieza(d.elementoActivo || d.elemento || nivel.aspectoDado.encendido) : texD[1]; d.sp.tint = 0xffffff; d.t0 = instantaneo ? -10 : 0;
       efectos.encender(id, instantaneo);
       const n = dados.filter(x => x.on).length;
       efectos.ponerProgreso(n / dados.length, n === dados.length, n, instantaneo);

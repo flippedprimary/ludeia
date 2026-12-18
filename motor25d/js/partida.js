@@ -101,6 +101,9 @@
     });
   } catch (e) { console.error(e); $("carga-txt").textContent = "No se ha podido cargar el escenario: " + e.message; return; }
   window.juego = juego; E.juego = juego; E.pos = () => juego.posicionNormalizada();
+  // solo en vistas previas (config.json «probarSecuencia»: true): botón 🎬 que reproduce la secuencia final del nivel; es solo visual, no toca el progreso ni envía nada
+  if (cfg && cfg.probarSecuencia && lvl && lvl.secuenciaFinal) { const b = document.createElement("button"); b.id = "b-secuencia"; b.textContent = "🎬"; b.title = b.ariaLabel = "Ver la secuencia final";
+    b.onclick = () => { if (document.getElementById("seq")) return; juego.pausar(true); L.secuencia(lvl.secuenciaFinal, { A, juego, base: BASE, nivel: lvl, E }).then(() => juego.pausar(false)); }; $("hud-der").prepend(b); }
   hud(); $("carga").style.display = "none";
   if (!S.m25 && !q.has("sinintro")) abrir("m-ayuda");
   E.vivo("mapa", true);

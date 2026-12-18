@@ -17,8 +17,24 @@
    "ancla": "suelo",
    "aditivo": false
   },
-  "portal_apagado": {
+  "espejo_cerrado": {
+   "x": 1608,
+   "y": 0,
+   "w": 337,
+   "h": 480,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "espejo_abierto": {
    "x": 0,
+   "y": 816,
+   "w": 339,
+   "h": 480,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "portal_apagado": {
+   "x": 341,
    "y": 816,
    "w": 446,
    "h": 459,
@@ -26,15 +42,23 @@
    "aditivo": false
   },
   "portal_activo": {
-   "x": 448,
+   "x": 789,
    "y": 816,
    "w": 499,
    "h": 459,
    "ancla": "suelo",
    "aditivo": false
   },
+  "atril_reflejo_activo": {
+   "x": 1290,
+   "y": 816,
+   "w": 386,
+   "h": 454,
+   "ancla": "suelo",
+   "aditivo": false
+  },
   "atril_abierto": {
-   "x": 949,
+   "x": 1678,
    "y": 816,
    "w": 355,
    "h": 447,
@@ -42,48 +66,256 @@
    "aditivo": false
   },
   "puerta_cerrada": {
-   "x": 1306,
-   "y": 816,
+   "x": 0,
+   "y": 1298,
    "w": 461,
    "h": 447,
    "ancla": "suelo",
    "aditivo": false
   },
   "puerta_abierta": {
-   "x": 0,
-   "y": 1277,
+   "x": 463,
+   "y": 1298,
    "w": 463,
    "h": 447,
    "ancla": "suelo",
    "aditivo": false
   },
+  "puerta_enigma_cerrada": {
+   "x": 928,
+   "y": 1298,
+   "w": 473,
+   "h": 440,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "puerta_enigma_abierta": {
+   "x": 1403,
+   "y": 1298,
+   "w": 439,
+   "h": 439,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "reloj_arena_activo": {
+   "x": 0,
+   "y": 1747,
+   "w": 308,
+   "h": 435,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "reloj_arena_reto": {
+   "x": 310,
+   "y": 1747,
+   "w": 267,
+   "h": 435,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "reloj_arena_reto_activo": {
+   "x": 579,
+   "y": 1747,
+   "w": 320,
+   "h": 435,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "reloj_arena": {
+   "x": 901,
+   "y": 1747,
+   "w": 259,
+   "h": 434,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "diorama_problema": {
+   "x": 1162,
+   "y": 1747,
+   "w": 369,
+   "h": 429,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "cristal_simulacion_reto_activo": {
+   "x": 1533,
+   "y": 1747,
+   "w": 328,
+   "h": 429,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "diorama_problema_activo": {
+   "x": 0,
+   "y": 2184,
+   "w": 369,
+   "h": 428,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "cristal_simulacion_activo": {
+   "x": 371,
+   "y": 2184,
+   "w": 312,
+   "h": 427,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "cristal_simulacion_reto": {
+   "x": 685,
+   "y": 2184,
+   "w": 258,
+   "h": 425,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "cristal_simulacion": {
+   "x": 945,
+   "y": 2184,
+   "w": 252,
+   "h": 422,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "puerta_reloj_abierta": {
+   "x": 1199,
+   "y": 2184,
+   "w": 406,
+   "h": 418,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "puerta_reloj_cerrada": {
+   "x": 1607,
+   "y": 2184,
+   "w": 406,
+   "h": 417,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "piedra_angular_reto": {
+   "x": 0,
+   "y": 2614,
+   "w": 309,
+   "h": 408,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "piedra_angular_reto_activa": {
+   "x": 311,
+   "y": 2614,
+   "w": 309,
+   "h": 408,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "puerta_forja_abierta": {
+   "x": 622,
+   "y": 2614,
+   "w": 454,
+   "h": 406,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "puerta_forja_cerrada": {
+   "x": 1078,
+   "y": 2614,
+   "w": 449,
+   "h": 401,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "mesa_epocas_activa": {
+   "x": 1529,
+   "y": 2614,
+   "w": 403,
+   "h": 400,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "piedra_angular": {
+   "x": 0,
+   "y": 3024,
+   "w": 305,
+   "h": 399,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "piedra_angular_activa": {
+   "x": 307,
+   "y": 3024,
+   "w": 304,
+   "h": 398,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "yunque_reto_activo": {
+   "x": 613,
+   "y": 3024,
+   "w": 424,
+   "h": 394,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "puerta_catedral_cerrada": {
+   "x": 1039,
+   "y": 3024,
+   "w": 371,
+   "h": 394,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "puerta_catedral_abierta": {
+   "x": 1412,
+   "y": 3024,
+   "w": 369,
+   "h": 394,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "mesa_epocas": {
+   "x": 0,
+   "y": 3425,
+   "w": 369,
+   "h": 390,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "yunque_activo": {
+   "x": 371,
+   "y": 3425,
+   "w": 419,
+   "h": 383,
+   "ancla": "suelo",
+   "aditivo": false
+  },
   "hito_obligatorio": {
-   "x": 465,
-   "y": 1277,
+   "x": 792,
+   "y": 3425,
    "w": 301,
    "h": 379,
    "ancla": "suelo",
    "aditivo": false
   },
   "hito_voluntario": {
-   "x": 768,
-   "y": 1277,
+   "x": 1095,
+   "y": 3425,
    "w": 310,
    "h": 378,
    "ancla": "suelo",
    "aditivo": false
   },
   "hito_refuerzo": {
-   "x": 1080,
-   "y": 1277,
+   "x": 1407,
+   "y": 3425,
    "w": 298,
    "h": 377,
    "ancla": "suelo",
    "aditivo": false
   },
   "hito_reto": {
-   "x": 1380,
-   "y": 1277,
+   "x": 1707,
+   "y": 3425,
    "w": 305,
    "h": 377,
    "ancla": "suelo",
@@ -91,73 +323,377 @@
   },
   "pedestal_hexagonal": {
    "x": 0,
-   "y": 1726,
+   "y": 3817,
    "w": 476,
    "h": 370,
    "ancla": "suelo",
    "aditivo": false
   },
-  "cofre_abierto": {
+  "atril_reflejo": {
    "x": 478,
-   "y": 1726,
+   "y": 3817,
+   "w": 339,
+   "h": 365,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "puerta_caverna_cerrada": {
+   "x": 819,
+   "y": 3817,
+   "w": 367,
+   "h": 364,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "puerta_caverna_abierta": {
+   "x": 1188,
+   "y": 3817,
+   "w": 367,
+   "h": 364,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "cofre_abierto": {
+   "x": 1557,
+   "y": 3817,
    "w": 351,
    "h": 359,
    "ancla": "suelo",
    "aditivo": false
   },
+  "panel_simulador": {
+   "x": 0,
+   "y": 4189,
+   "w": 337,
+   "h": 359,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "panel_simulador_activo": {
+   "x": 339,
+   "y": 4189,
+   "w": 343,
+   "h": 358,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "brujula_activa": {
+   "x": 684,
+   "y": 4189,
+   "w": 357,
+   "h": 354,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "brujula_reto": {
+   "x": 1043,
+   "y": 4189,
+   "w": 334,
+   "h": 353,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "brujula_reto_activa": {
+   "x": 1379,
+   "y": 4189,
+   "w": 374,
+   "h": 353,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "brujula": {
+   "x": 0,
+   "y": 4550,
+   "w": 309,
+   "h": 352,
+   "ancla": "suelo",
+   "aditivo": false
+  },
   "atril_cerrado": {
-   "x": 831,
-   "y": 1726,
+   "x": 311,
+   "y": 4550,
    "w": 350,
    "h": 350,
    "ancla": "suelo",
    "aditivo": false
   },
+  "engranaje_activo": {
+   "x": 663,
+   "y": 4550,
+   "w": 378,
+   "h": 345,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "engranaje_reto_activo": {
+   "x": 1043,
+   "y": 4550,
+   "w": 387,
+   "h": 344,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "engranaje_reto": {
+   "x": 1432,
+   "y": 4550,
+   "w": 357,
+   "h": 343,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "engranaje": {
+   "x": 0,
+   "y": 4904,
+   "w": 355,
+   "h": 342,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "mesa_planos": {
+   "x": 357,
+   "y": 4904,
+   "w": 363,
+   "h": 333,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "mesa_planos_activa": {
+   "x": 722,
+   "y": 4904,
+   "w": 363,
+   "h": 333,
+   "ancla": "suelo",
+   "aditivo": false
+  },
   "efecto_rayo": {
-   "x": 1183,
-   "y": 1726,
+   "x": 1087,
+   "y": 4904,
    "w": 273,
    "h": 326,
    "ancla": "suelo",
    "aditivo": true
   },
   "estandarte": {
-   "x": 1458,
-   "y": 1726,
+   "x": 1362,
+   "y": 4904,
    "w": 234,
    "h": 324,
    "ancla": "suelo",
    "aditivo": false
   },
   "cofre_cerrado": {
-   "x": 1694,
-   "y": 1726,
+   "x": 1598,
+   "y": 4904,
    "w": 350,
    "h": 299,
    "ancla": "suelo",
    "aditivo": false
   },
-  "efecto_anillo": {
+  "yunque_reto": {
    "x": 0,
-   "y": 2098,
+   "y": 5248,
+   "w": 424,
+   "h": 279,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "yunque": {
+   "x": 426,
+   "y": 5248,
+   "w": 418,
+   "h": 278,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "efecto_anillo": {
+   "x": 846,
+   "y": 5248,
    "w": 273,
    "h": 227,
    "ancla": "centro",
    "aditivo": true
   },
+  "espejo_niebla": {
+   "x": 1121,
+   "y": 5248,
+   "w": 185,
+   "h": 219,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "puerta_taberna_abierta": {
+   "x": 1308,
+   "y": 5248,
+   "w": 244,
+   "h": 218,
+   "ancla": "suelo",
+   "aditivo": false
+  },
   "efecto_chispas": {
-   "x": 275,
-   "y": 2098,
+   "x": 1554,
+   "y": 5248,
    "w": 204,
    "h": 210,
    "ancla": "centro",
    "aditivo": true
   },
   "cristal": {
-   "x": 481,
-   "y": 2098,
+   "x": 1760,
+   "y": 5248,
    "w": 237,
    "h": 194,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "pergamino_forja_activo": {
+   "x": 0,
+   "y": 5529,
+   "w": 201,
+   "h": 167,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "pergamino_forja": {
+   "x": 203,
+   "y": 5529,
+   "w": 194,
+   "h": 160,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "tablon_gremio": {
+   "x": 399,
+   "y": 5529,
+   "w": 145,
+   "h": 158,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "sello_z8_roto": {
+   "x": 546,
+   "y": 5529,
+   "w": 146,
+   "h": 132,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "sello_z6_roto": {
+   "x": 694,
+   "y": 5529,
+   "w": 145,
+   "h": 130,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "sello_z7_roto": {
+   "x": 841,
+   "y": 5529,
+   "w": 145,
+   "h": 130,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "sello_z2_roto": {
+   "x": 988,
+   "y": 5529,
+   "w": 143,
+   "h": 129,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "sello_z5_roto": {
+   "x": 1133,
+   "y": 5529,
+   "w": 142,
+   "h": 128,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "sello_z4_roto": {
+   "x": 1277,
+   "y": 5529,
+   "w": 139,
+   "h": 125,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "sello_z3_roto": {
+   "x": 1418,
+   "y": 5529,
+   "w": 137,
+   "h": 123,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "sello_z1_roto": {
+   "x": 1557,
+   "y": 5529,
+   "w": 135,
+   "h": 121,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "sello_z5": {
+   "x": 1694,
+   "y": 5529,
+   "w": 123,
+   "h": 115,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "sello_z6": {
+   "x": 1819,
+   "y": 5529,
+   "w": 123,
+   "h": 115,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "sello_z7": {
+   "x": 0,
+   "y": 5698,
+   "w": 123,
+   "h": 115,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "sello_z8": {
+   "x": 125,
+   "y": 5698,
+   "w": 123,
+   "h": 115,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "sello_z1": {
+   "x": 250,
+   "y": 5698,
+   "w": 119,
+   "h": 111,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "sello_z4": {
+   "x": 371,
+   "y": 5698,
+   "w": 119,
+   "h": 111,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "sello_z3": {
+   "x": 492,
+   "y": 5698,
+   "w": 117,
+   "h": 109,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "sello_z2": {
+   "x": 611,
+   "y": 5698,
+   "w": 115,
+   "h": 107,
    "ancla": "suelo",
    "aditivo": false
   }
