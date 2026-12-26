@@ -132,11 +132,14 @@
     function activarObjetos() {
       const n = dados.filter(x => x.on).length;
       objetos.forEach(o => {
-        const A = o.activar || "";
-        const a = A === "oraculo" ? oraculoAbierto : /^Z/.test(A) ? !!(dados.find(d => d.id === A) || {}).on : /^progreso:/.test(A) ? n >= +A.split(":")[1] : false;
+        const cond = A => A === "oraculo" ? oraculoAbierto : /^Z/.test(A) ? !!(dados.find(d => d.id === A) || {}).on : /^progreso:/.test(A) ? n >= +A.split(":")[1] : false;
+        if (o.desaparecer && !o.ido && cond(o.desaparecer)) {   // desaparecer: otra condición que lo retira (p. ej. el espejo agrietado cuando estalla)
+          o.ido = true; const s0 = o.s, t0 = performance.now(); const f = () => { const k = (performance.now() - t0) / 900; s0.alpha = Math.max(0, s0.alpha - k); if (k < 1) requestAnimationFrame(f); else s0.visible = false; }; f();
+        }
+        const a = cond(o.activar || "");
         if (!a || o.on) return;
         o.on = true; if (o.ocultarAlActivar) { const s0 = o.s, t0 = performance.now(); const f = () => { const k = (performance.now() - t0) / 900; s0.alpha = Math.max(0, 1 - k); if (k < 1) requestAnimationFrame(f); else s0.visible = false; }; f(); }   // p. ej. la niebla del espejo que se disipa
-        if (o.activo && pieza(o.activo)) { o.s.texture = pieza(o.activo); o.s.scale.set((o.ancho || EL.piezas[o.activo].w) / EL.piezas[o.activo].w); }
+        if (o.activo && pieza(o.activo)) { o.s.texture = pieza(o.activo); o.s.scale.set((o.anchoActivo || o.ancho || EL.piezas[o.activo].w) / EL.piezas[o.activo].w); }
         if (!o.sinEfecto) estallido(o.x, o.y - (o.ancho || 200) * .4);
       });
     }
@@ -372,7 +375,7 @@
         const e = f.t / f.dur; if (e >= 1) { f.s.destroy(); fx.splice(i, 1); continue; }
         f.s.alpha = e < .15 ? e / .15 : 1 - (e - .15) / .85; const ee = 1 - (1 - e) * (1 - e), kk = f.k * (1 + (f.crece || 0) * ee); f.s.scale.set(kk, kk * (f.aplana || 1)); f.s.y -= (f.sube || 0) * dt;
       }
-      objetos.forEach(o => { if (o.halo) o.halo.alpha = suave(o.halo.alpha, o.on ? 0.5 + Math.sin(t * 2.5 + o.x) * .15 : 0.05, 2, dt); if (o.oculto) o.s.alpha = suave(o.s.alpha, o.on ? 0.85 + Math.sin(t * 2 + o.x) * .15 : 0, 1.5, dt); });
+      objetos.forEach(o => { if (o.halo) o.halo.alpha = suave(o.halo.alpha, o.on ? 0.5 + Math.sin(t * 2.5 + o.x) * .15 : 0.05, 2, dt); if (o.oculto && !o.ido) o.s.alpha = suave(o.s.alpha, o.on ? (o.fijo ? 1 : 0.85 + Math.sin(t * 2 + o.x) * .15) : 0, 1.5, dt); });   // fijo: aparece sólido, sin parpadeo
       efectos.actualizar(dt, cam, vm);
       // exploración y minimapa (4 veces por segundo)
       acum += dt;

@@ -1,3 +1,24 @@
+function ludeiaVideoFinal(src,clave,forzar){
+  // gran final de LUDEIA: vídeo a pantalla completa al conseguir la última carta (una vez; «forzar» lo repite)
+  try{if(!forzar&&localStorage.getItem(clave))return Promise.resolve(false);}catch(e){}
+  if(document.getElementById("ludeia-vf"))return Promise.resolve(false);
+  return new Promise(function(res){
+    var d=document.createElement("div");d.id="ludeia-vf";d.setAttribute("role","dialog");d.setAttribute("aria-label","Gran final de LUDEIA");
+    d.style.cssText="position:fixed;inset:0;z-index:2147483000;background:#000;display:flex;align-items:center;justify-content:center";
+    var bs="position:absolute;font:600 16px Georgia,serif;color:#fff3d6;background:rgba(20,16,50,.75);border:1px solid #f2c14e;border-radius:10px;padding:10px 18px;cursor:pointer";
+    d.innerHTML='<video playsinline preload="auto" style="width:100%;height:100%;object-fit:contain;background:#000"></video>'+
+      '<button type="button" id="vf-play" style="'+bs+';display:none;font-size:22px;padding:16px 28px">▶ Ver el gran final</button>'+
+      '<button type="button" id="vf-skip" style="'+bs+';top:16px;right:16px">Saltar ⏭</button>';
+    document.body.appendChild(d);
+    var v=d.querySelector("video"),play=d.querySelector("#vf-play"),hecho=false;
+    function cerrar(visto){if(hecho)return;hecho=true;if(visto){try{localStorage.setItem(clave,String(Date.now()));}catch(e){}}try{v.pause();}catch(e){}d.remove();res(visto);}
+    v.onended=function(){cerrar(true);};v.onerror=function(){cerrar(false);};
+    d.querySelector("#vf-skip").onclick=function(){cerrar(true);};
+    function intentar(){var p=v.play();if(p&&p.catch)p.catch(function(){play.style.display="block";});}
+    play.onclick=function(){play.style.display="none";v.muted=false;intentar();};
+    v.src=src;intentar();
+  });
+}
 /* LUDEIA 2.5D · Partida (común a los 15 niveles): identificación → acceso → personaje → exploración con la capa educativa
    (preguntas con vidas, Sala de la Carta, envío, informe, mazo, progreso en directo y cierre de sesión por el docente).
    El servidor se configura en config.json ({"endpoint": "https://script.google.com/.../exec"}); vacío = sin servidor (PDF). */
@@ -169,6 +190,12 @@
       <div class="fila"><button class="b prim" id="f-pdf">Descargar informe PDF</button><button class="b" id="f-reenv">Reenviar resultados</button><button class="b" id="f-rev">Revisar mis respuestas</button><button class="b" id="f-salir">Volver al escenario</button>${q.get("desde") === "portada" ? '<button class="b" id="f-portada">Volver a las sesiones</button>' : ""}</div>
       <div id="f-val"></div><h3>Tu Mazo Primordial</h3>${E.htmlMazo("recursos")}</div>`;
     const st = estadoEnvio; if (E._ultimo) st(E._ultimo);
+    if (A.numSesion === 15) {   // la última carta del Mazo Primordial: gran final en vídeo (automático una vez)
+      const vfSrc = "../final/ludeia_final.mp4", vfClave = "ludeia:videoFinal:" + A.id;
+      const fila = raiz.querySelector(".fila"); if (fila) fila.insertAdjacentHTML("beforeend", '<button class="b" id="f-vfinal">▶ Ver de nuevo el gran final</button>');
+      const bv = raiz.querySelector("#f-vfinal"); if (bv) bv.onclick = () => ludeiaVideoFinal(vfSrc, vfClave, true);
+      ludeiaVideoFinal(vfSrc, vfClave, false);
+    }
     raiz.querySelector("#f-val").innerHTML = S.valoracion ? `<h3>La valoración del Faro</h3><div class="glob">${esc(S.valoracion.global)}</div>` : "";
     raiz.querySelector("#f-pdf").onclick = () => { try { E.pdf(); st("Informe PDF descargado."); } catch (e) { st("No se ha podido generar el PDF."); } };
     raiz.querySelector("#f-reenv").onclick = () => { S.enviado = false; E._envio = true; E.enviar(st, 0); };
