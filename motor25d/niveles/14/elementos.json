@@ -1,0 +1,85 @@
+{
+ "atlas": "elementos.webp",
+ "piezas": {
+  "ludovica_dado": {
+   "x": 0,
+   "y": 0,
+   "w": 513,
+   "h": 706,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "gremio_1": {
+   "x": 515,
+   "y": 0,
+   "w": 486,
+   "h": 696,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "gremio_4": {
+   "x": 1003,
+   "y": 0,
+   "w": 521,
+   "h": 691,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "gremio_2": {
+   "x": 0,
+   "y": 708,
+   "w": 535,
+   "h": 690,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "gremio_3": {
+   "x": 537,
+   "y": 708,
+   "w": 560,
+   "h": 683,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "gran_espejo": {
+   "x": 1099,
+   "y": 708,
+   "w": 494,
+   "h": 575,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "gran_espejo_agrietado": {
+   "x": 0,
+   "y": 1400,
+   "w": 456,
+   "h": 546,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "gran_espejo_roto": {
+   "x": 458,
+   "y": 1400,
+   "w": 476,
+   "h": 544,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "espejo_tachado": {
+   "x": 936,
+   "y": 1400,
+   "w": 216,
+   "h": 377,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "espejo_quebrado": {
+   "x": 1154,
+   "y": 1400,
+   "w": 223,
+   "h": 376,
+   "ancla": "suelo",
+   "aditivo": false
+  }
+ }
+}

@@ -1,0 +1,1463 @@
+{
+ "personaje": {
+  "altura": 360,
+  "radio": 46,
+  "velocidad": 640
+ },
+ "camara": {
+  "vistaAlturas": 6.5,
+  "vistaMin": 4,
+  "vistaMax": 14,
+  "suavizado": 6,
+  "zonaMuerta": [
+   0.12,
+   0.1
+  ]
+ },
+ "aspectoDado": {
+  "apagado": "espejo_tachado",
+  "encendido": "espejo_quebrado",
+  "ancho": 400,
+  "tinteApagado": "#b9b2a6",
+  "alturaHalo": 0.6,
+  "escalaHalo": 0.55,
+  "chispas": true,
+  "abrirAlLlegar": true
+ },
+ "efectos": {
+  "encender": [
+   "efecto_anillo",
+   "efecto_chispas"
+  ],
+  "oraculo": "efecto_rayo"
+ },
+ "particulas": [
+  {
+   "tipo": "polvo",
+   "cantidad": 110
+  }
+ ],
+ "_ayuda": "Configuración del nivel en coordenadas del mundo (8192x4608). La edita editor.html; ludeia25.py la publica.",
+ "nombre": "Reino de la Grisalla",
+ "sesion": 14,
+ "mapa": "mapas/14_espejos.png",
+ "inicio": [
+  4098,
+  4432
+ ],
+ "transitable": [
+  {
+   "nombre": "islas",
+   "exterior": [
+    [
+     7736,
+     1959
+    ],
+    [
+     7719,
+     1902
+    ],
+    [
+     7496,
+     1574
+    ],
+    [
+     7534,
+     1549
+    ],
+    [
+     7550,
+     1520
+    ],
+    [
+     7542,
+     1497
+    ],
+    [
+     7504,
+     1468
+    ],
+    [
+     7368,
+     1426
+    ],
+    [
+     7144,
+     1402
+    ],
+    [
+     6930,
+     1404
+    ],
+    [
+     6736,
+     1430
+    ],
+    [
+     6729,
+     1393
+    ],
+    [
+     6704,
+     1358
+    ],
+    [
+     6399,
+     1102
+    ],
+    [
+     6132,
+     935
+    ],
+    [
+     5937,
+     884
+    ],
+    [
+     5752,
+     867
+    ],
+    [
+     5616,
+     869
+    ],
+    [
+     5486,
+     884
+    ],
+    [
+     5383,
+     911
+    ],
+    [
+     5327,
+     945
+    ],
+    [
+     5319,
+     962
+    ],
+    [
+     5324,
+     981
+    ],
+    [
+     5377,
+     1016
+    ],
+    [
+     4867,
+     1593
+    ],
+    [
+     4839,
+     1642
+    ],
+    [
+     4834,
+     1675
+    ],
+    [
+     4844,
+     1721
+    ],
+    [
+     4993,
+     2014
+    ],
+    [
+     4625,
+     2212
+    ],
+    [
+     4589,
+     2243
+    ],
+    [
+     3608,
+     2243
+    ],
+    [
+     3571,
+     2212
+    ],
+    [
+     3205,
+     2015
+    ],
+    [
+     3356,
+     1715
+    ],
+    [
+     3362,
+     1659
+    ],
+    [
+     3347,
+     1616
+    ],
+    [
+     2842,
+     1039
+    ],
+    [
+     2868,
+     1006
+    ],
+    [
+     2852,
+     976
+    ],
+    [
+     2816,
+     955
+    ],
+    [
+     2743,
+     932
+    ],
+    [
+     2573,
+     908
+    ],
+    [
+     2363,
+     910
+    ],
+    [
+     2179,
+     940
+    ],
+    [
+     2118,
+     921
+    ],
+    [
+     2065,
+     935
+    ],
+    [
+     1798,
+     1102
+    ],
+    [
+     1493,
+     1358
+    ],
+    [
+     1468,
+     1393
+    ],
+    [
+     1461,
+     1432
+    ],
+    [
+     1261,
+     1412
+    ],
+    [
+     1047,
+     1414
+    ],
+    [
+     855,
+     1438
+    ],
+    [
+     732,
+     1478
+    ],
+    [
+     688,
+     1519
+    ],
+    [
+     688,
+     1538
+    ],
+    [
+     710,
+     1563
+    ],
+    [
+     478,
+     1902
+    ],
+    [
+     461,
+     1959
+    ],
+    [
+     550,
+     2379
+    ],
+    [
+     576,
+     2428
+    ],
+    [
+     536,
+     2452
+    ],
+    [
+     516,
+     2479
+    ],
+    [
+     523,
+     2511
+    ],
+    [
+     549,
+     2533
+    ],
+    [
+     624,
+     2565
+    ],
+    [
+     730,
+     2590
+    ],
+    [
+     980,
+     2617
+    ],
+    [
+     1269,
+     2615
+    ],
+    [
+     1531,
+     2578
+    ],
+    [
+     1510,
+     2644
+    ],
+    [
+     1526,
+     2701
+    ],
+    [
+     1781,
+     3057
+    ],
+    [
+     2130,
+     3285
+    ],
+    [
+     2141,
+     3314
+    ],
+    [
+     2177,
+     3342
+    ],
+    [
+     2244,
+     3370
+    ],
+    [
+     2350,
+     3396
+    ],
+    [
+     2487,
+     3416
+    ],
+    [
+     2689,
+     3428
+    ],
+    [
+     3004,
+     3416
+    ],
+    [
+     3134,
+     3397
+    ],
+    [
+     3238,
+     3372
+    ],
+    [
+     3254,
+     3409
+    ],
+    [
+     3288,
+     3443
+    ],
+    [
+     3553,
+     3604
+    ],
+    [
+     3552,
+     3648
+    ],
+    [
+     3587,
+     3691
+    ],
+    [
+     3676,
+     3734
+    ],
+    [
+     3823,
+     3769
+    ],
+    [
+     3775,
+     3771
+    ],
+    [
+     3768,
+     4334
+    ],
+    [
+     2451,
+     4334
+    ],
+    [
+     2451,
+     4603
+    ],
+    [
+     5687,
+     4603
+    ],
+    [
+     5687,
+     4334
+    ],
+    [
+     4439,
+     4334
+    ],
+    [
+     4432,
+     3771
+    ],
+    [
+     4374,
+     3769
+    ],
+    [
+     4487,
+     3745
+    ],
+    [
+     4586,
+     3706
+    ],
+    [
+     4630,
+     3673
+    ],
+    [
+     4648,
+     3626
+    ],
+    [
+     4906,
+     3494
+    ],
+    [
+     5092,
+     3420
+    ],
+    [
+     5143,
+     3381
+    ],
+    [
+     5387,
+     3409
+    ],
+    [
+     5693,
+     3409
+    ],
+    [
+     5934,
+     3383
+    ],
+    [
+     6043,
+     3357
+    ],
+    [
+     6105,
+     3332
+    ],
+    [
+     6151,
+     3290
+    ],
+    [
+     6150,
+     3269
+    ],
+    [
+     6134,
+     3242
+    ],
+    [
+     6394,
+     3076
+    ],
+    [
+     6422,
+     3050
+    ],
+    [
+     6671,
+     2701
+    ],
+    [
+     6687,
+     2644
+    ],
+    [
+     6670,
+     2584
+    ],
+    [
+     6895,
+     2617
+    ],
+    [
+     7197,
+     2624
+    ],
+    [
+     7477,
+     2595
+    ],
+    [
+     7577,
+     2572
+    ],
+    [
+     7652,
+     2542
+    ],
+    [
+     7685,
+     2510
+    ],
+    [
+     7685,
+     2485
+    ],
+    [
+     7659,
+     2458
+    ],
+    [
+     7612,
+     2435
+    ],
+    [
+     7647,
+     2379
+    ]
+   ],
+   "agujeros": [
+    [
+     [
+      4371,
+      3496
+     ],
+     [
+      4307,
+      2448
+     ],
+     [
+      4586,
+      2448
+     ],
+     [
+      4618,
+      2468
+     ],
+     [
+      4667,
+      2478
+     ],
+     [
+      4869,
+      2468
+     ],
+     [
+      4936,
+      2452
+     ],
+     [
+      5716,
+      2515
+     ],
+     [
+      6441,
+      2653
+     ],
+     [
+      6256,
+      2910
+     ],
+     [
+      5921,
+      3123
+     ],
+     [
+      5882,
+      3171
+     ],
+     [
+      5667,
+      3151
+     ],
+     [
+      5439,
+      3150
+     ],
+     [
+      5277,
+      3161
+     ],
+     [
+      5075,
+      3195
+     ],
+     [
+      5026,
+      3195
+     ],
+     [
+      4889,
+      3248
+     ],
+     [
+      4853,
+      3242
+     ],
+     [
+      4812,
+      3250
+     ],
+     [
+      4389,
+      3501
+     ]
+    ],
+    [
+     [
+      3826,
+      3496
+     ],
+     [
+      3794,
+      3503
+     ],
+     [
+      3385,
+      3250
+     ],
+     [
+      3321,
+      3244
+     ],
+     [
+      3250,
+      3212
+     ],
+     [
+      3158,
+      3189
+     ],
+     [
+      2950,
+      3161
+     ],
+     [
+      2689,
+      3154
+     ],
+     [
+      2487,
+      3166
+     ],
+     [
+      2323,
+      3192
+     ],
+     [
+      2305,
+      3152
+     ],
+     [
+      2276,
+      3123
+     ],
+     [
+      1941,
+      2910
+     ],
+     [
+      1756,
+      2653
+     ],
+     [
+      2481,
+      2515
+     ],
+     [
+      3261,
+      2452
+     ],
+     [
+      3328,
+      2468
+     ],
+     [
+      3530,
+      2478
+     ],
+     [
+      3579,
+      2468
+     ],
+     [
+      3611,
+      2448
+     ],
+     [
+      3895,
+      2448
+     ]
+    ],
+    [
+     [
+      664,
+      1978
+     ],
+     [
+      865,
+      1682
+     ],
+     [
+      882,
+      1622
+     ],
+     [
+      1047,
+      1642
+     ],
+     [
+      1224,
+      1645
+     ],
+     [
+      1389,
+      1634
+     ],
+     [
+      1530,
+      1610
+     ],
+     [
+      1549,
+      1675
+     ],
+     [
+      1603,
+      1711
+     ],
+     [
+      2899,
+      2073
+     ],
+     [
+      3113,
+      2189
+     ],
+     [
+      2423,
+      2245
+     ],
+     [
+      1684,
+      2386
+     ],
+     [
+      1613,
+      2422
+     ],
+     [
+      1440,
+      2379
+     ],
+     [
+      1199,
+      2357
+     ],
+     [
+      956,
+      2359
+     ],
+     [
+      743,
+      2384
+     ],
+     [
+      743,
+      2337
+     ]
+    ],
+    [
+     [
+      7533,
+      1978
+     ],
+     [
+      7454,
+      2337
+     ],
+     [
+      7458,
+      2397
+     ],
+     [
+      7248,
+      2374
+     ],
+     [
+      7001,
+      2371
+     ],
+     [
+      6757,
+      2393
+     ],
+     [
+      6594,
+      2431
+     ],
+     [
+      6557,
+      2402
+     ],
+     [
+      6513,
+      2386
+     ],
+     [
+      5774,
+      2245
+     ],
+     [
+      5084,
+      2189
+     ],
+     [
+      5298,
+      2073
+     ],
+     [
+      6594,
+      1711
+     ],
+     [
+      6628,
+      1694
+     ],
+     [
+      6653,
+      1667
+     ],
+     [
+      6666,
+      1631
+     ],
+     [
+      6664,
+      1588
+     ],
+     [
+      6818,
+      1621
+     ],
+     [
+      6974,
+      1634
+     ],
+     [
+      7144,
+      1634
+     ],
+     [
+      7314,
+      1618
+     ],
+     [
+      7332,
+      1682
+     ]
+    ],
+    [
+     [
+      1641,
+      1489
+     ],
+     [
+      1918,
+      1256
+     ],
+     [
+      2164,
+      1105
+     ],
+     [
+      2199,
+      1074
+     ],
+     [
+      2402,
+      1101
+     ],
+     [
+      2628,
+      1094
+     ],
+     [
+      2633,
+      1140
+     ],
+     [
+      2655,
+      1181
+     ],
+     [
+      3104,
+      1692
+     ],
+     [
+      2995,
+      1901
+     ],
+     [
+      1671,
+      1527
+     ]
+    ],
+    [
+     [
+      6573,
+      1503
+     ],
+     [
+      6568,
+      1519
+     ],
+     [
+      5202,
+      1901
+     ],
+     [
+      5092,
+      1692
+     ],
+     [
+      5550,
+      1172
+     ],
+     [
+      5569,
+      1107
+     ],
+     [
+      5558,
+      1055
+     ],
+     [
+      5786,
+      1061
+     ],
+     [
+      5982,
+      1036
+     ],
+     [
+      5996,
+      1070
+     ],
+     [
+      6020,
+      1097
+     ],
+     [
+      6279,
+      1256
+     ]
+    ]
+   ]
+  }
+ ],
+ "dados": [
+  {
+   "id": "Z1",
+   "x": 2745,
+   "y": 3291,
+   "radio": 440,
+   "elemento": "espejo_tachado",
+   "elementoActivo": "espejo_quebrado",
+   "color": "#ffd27a",
+   "desplazamiento": [
+    -59,
+    -98
+   ]
+  },
+  {
+   "id": "Z2",
+   "x": 1103,
+   "y": 2488,
+   "radio": 440,
+   "elemento": "espejo_tachado",
+   "elementoActivo": "espejo_quebrado",
+   "color": "#ffd27a",
+   "desplazamiento": [
+    -64,
+    -59
+   ]
+  },
+  {
+   "id": "Z3",
+   "x": 1177,
+   "y": 1528,
+   "radio": 440,
+   "elemento": "espejo_tachado",
+   "elementoActivo": "espejo_quebrado",
+   "color": "#ffd27a",
+   "desplazamiento": [
+    -25,
+    -59
+   ]
+  },
+  {
+   "id": "Z4",
+   "x": 2476,
+   "y": 1004,
+   "radio": 440,
+   "elemento": "espejo_tachado",
+   "elementoActivo": "espejo_quebrado",
+   "color": "#ffd27a",
+   "desplazamiento": [
+    -39,
+    -69
+   ]
+  },
+  {
+   "id": "Z5",
+   "x": 5711,
+   "y": 965,
+   "radio": 440,
+   "elemento": "espejo_tachado",
+   "elementoActivo": "espejo_quebrado",
+   "color": "#ffd27a",
+   "desplazamiento": [
+    0,
+    -54
+   ]
+  },
+  {
+   "id": "Z6",
+   "x": 7060,
+   "y": 1518,
+   "radio": 440,
+   "elemento": "espejo_tachado",
+   "elementoActivo": "espejo_quebrado",
+   "color": "#ffd27a",
+   "desplazamiento": [
+    10,
+    -69
+   ]
+  },
+  {
+   "id": "Z7",
+   "x": 7099,
+   "y": 2497,
+   "radio": 440,
+   "elemento": "espejo_tachado",
+   "elementoActivo": "espejo_quebrado",
+   "color": "#ffd27a",
+   "desplazamiento": [
+    20,
+    -69
+   ]
+  },
+  {
+   "id": "Z8",
+   "x": 5540,
+   "y": 3281,
+   "radio": 440,
+   "elemento": "espejo_tachado",
+   "elementoActivo": "espejo_quebrado",
+   "color": "#ffd27a",
+   "desplazamiento": [
+    -39,
+    -88
+   ]
+  }
+ ],
+ "oraculo": {
+  "puerta": [
+   4098,
+   2228
+  ],
+  "zona": [
+   [
+    3873,
+    2292
+   ],
+   [
+    4324,
+    2292
+   ],
+   [
+    4324,
+    2429
+   ],
+   [
+    3873,
+    2429
+   ]
+  ]
+ },
+ "objetos": [
+  {
+   "elemento": "gran_espejo",
+   "activo": "gran_espejo_agrietado",
+   "activar": "oraculo",
+   "desaparecer": "progreso:8",
+   "fondo": true,
+   "x": 4098,
+   "y": 2360,
+   "ancho": 1935,
+   "anchoActivo": 1830,
+   "radio": 760,
+   "interaccion": {
+    "titulo": "El Gran Espejo de la Grisalla",
+    "texto": [
+     "En el centro de la niebla, la Grisalla muestra su forma real: un enorme espejo que solo devuelve notas, etiquetas y tachones rojos. Se alimenta de la evaluación que juzga y no ayuda a crecer.",
+     "Nadie puede atacarla de frente. La única forma de vencerla es darle la vuelta a su arma: evaluar para que el otro crezca.",
+     "Quiebra los ocho espejos de las islas con retroalimentación que ilumine: con cuatro se agrietará el Gran Espejo; cuando caiga el último, Ludovica quedará libre."
+    ]
+   }
+  },
+  {
+   "elemento": "gran_espejo_roto",
+   "activar": "progreso:8",
+   "oculto": true,
+   "fijo": true,
+   "fondo": true,
+   "x": 4098,
+   "y": 2360,
+   "ancho": 1866
+  },
+  {
+   "elemento": "ludovica_dado",
+   "activar": "progreso:8",
+   "oculto": true,
+   "fijo": true,
+   "x": 4098,
+   "y": 2644,
+   "ancho": 330
+  },
+  {
+   "elemento": "gremio_1",
+   "activar": "progreso:8",
+   "oculto": true,
+   "fijo": true,
+   "sinEfecto": true,
+   "x": 3844,
+   "y": 2801,
+   "ancho": 265
+  },
+  {
+   "elemento": "gremio_2",
+   "activar": "progreso:8",
+   "oculto": true,
+   "fijo": true,
+   "sinEfecto": true,
+   "x": 4353,
+   "y": 2801,
+   "ancho": 265
+  },
+  {
+   "elemento": "gremio_3",
+   "activar": "progreso:8",
+   "oculto": true,
+   "fijo": true,
+   "sinEfecto": true,
+   "x": 3667,
+   "y": 3075,
+   "ancho": 265
+  },
+  {
+   "elemento": "gremio_4",
+   "activar": "progreso:8",
+   "oculto": true,
+   "fijo": true,
+   "sinEfecto": true,
+   "x": 4530,
+   "y": 3075,
+   "ancho": 265
+  },
+  {
+   "elemento": "efecto_rayo",
+   "activar": "progreso:8",
+   "oculto": true,
+   "sinEfecto": true,
+   "fondo": true,
+   "x": 4098,
+   "y": 2302,
+   "ancho": 1500
+  }
+ ],
+ "recortes": [],
+ "luces": [
+  {
+   "x": 1951,
+   "y": 784,
+   "r": 300,
+   "color": "#ffd28a",
+   "parpadeo": 0.2
+  },
+  {
+   "x": 2868,
+   "y": 686,
+   "r": 300,
+   "color": "#ffd28a",
+   "parpadeo": 0.2
+  },
+  {
+   "x": 637,
+   "y": 1322,
+   "r": 300,
+   "color": "#ffd28a",
+   "parpadeo": 0.2
+  },
+  {
+   "x": 1407,
+   "y": 1102,
+   "r": 280,
+   "color": "#ffd28a",
+   "parpadeo": 0.2
+  },
+  {
+   "x": 476,
+   "y": 2204,
+   "r": 300,
+   "color": "#ffd28a",
+   "parpadeo": 0.2
+  },
+  {
+   "x": 1677,
+   "y": 2302,
+   "r": 280,
+   "color": "#ffd28a",
+   "parpadeo": 0.2
+  },
+  {
+   "x": 2206,
+   "y": 2914,
+   "r": 300,
+   "color": "#ffd28a",
+   "parpadeo": 0.2
+  },
+  {
+   "x": 3196,
+   "y": 2938,
+   "r": 300,
+   "color": "#ffd28a",
+   "parpadeo": 0.2
+  },
+  {
+   "x": 3618,
+   "y": 3207,
+   "r": 300,
+   "color": "#ffd28a",
+   "parpadeo": 0.2
+  },
+  {
+   "x": 4584,
+   "y": 3207,
+   "r": 300,
+   "color": "#ffd28a",
+   "parpadeo": 0.2
+  },
+  {
+   "x": 2819,
+   "y": 4040,
+   "r": 300,
+   "color": "#ffd28a",
+   "parpadeo": 0.2
+  },
+  {
+   "x": 5304,
+   "y": 4040,
+   "r": 300,
+   "color": "#ffd28a",
+   "parpadeo": 0.2
+  },
+  {
+   "x": 5285,
+   "y": 686,
+   "r": 300,
+   "color": "#ffd28a",
+   "parpadeo": 0.2
+  },
+  {
+   "x": 6187,
+   "y": 784,
+   "r": 300,
+   "color": "#ffd28a",
+   "parpadeo": 0.2
+  },
+  {
+   "x": 6790,
+   "y": 1102,
+   "r": 280,
+   "color": "#ffd28a",
+   "parpadeo": 0.2
+  },
+  {
+   "x": 7550,
+   "y": 1322,
+   "r": 300,
+   "color": "#ffd28a",
+   "parpadeo": 0.2
+  },
+  {
+   "x": 6520,
+   "y": 2302,
+   "r": 280,
+   "color": "#ffd28a",
+   "parpadeo": 0.2
+  },
+  {
+   "x": 7726,
+   "y": 2204,
+   "r": 300,
+   "color": "#ffd28a",
+   "parpadeo": 0.2
+  },
+  {
+   "x": 4991,
+   "y": 2938,
+   "r": 300,
+   "color": "#ffd28a",
+   "parpadeo": 0.2
+  },
+  {
+   "x": 5981,
+   "y": 2914,
+   "r": 300,
+   "color": "#ffd28a",
+   "parpadeo": 0.2
+  },
+  {
+   "x": 4098,
+   "y": 2155,
+   "r": 620,
+   "color": "#d8a8ff",
+   "parpadeo": 0.25
+  }
+ ],
+ "agua": [],
+ "descubrimientos": [
+  {
+   "id": "gran-espejo",
+   "zona": [
+    3873,
+    2292,
+    451,
+    147
+   ],
+   "foco": [
+    4098,
+    1273
+   ],
+   "vista": 9,
+   "titulo": "El Gran Espejo de la Grisalla"
+  },
+  {
+   "id": "pasarela",
+   "zona": [
+    3834,
+    2742,
+    539,
+    392
+   ],
+   "foco": [
+    4098,
+    1861
+   ],
+   "vista": 12,
+   "titulo": "El Corazón de la Grisalla"
+  }
+ ],
+ "grisalla": {
+  "saturacion": 0.0,
+  "oscuridad": 0.62,
+  "niebla": 0.5,
+  "zonas": []
+ },
+ "elementos": "elementos.json",
+ "vocabulario": {
+  "singular": "espejo",
+  "plural": "espejos",
+  "participio": "quebrado",
+  "articulo": "el"
+ },
+ "mision": "Responde a las preguntas de los ocho espejos de las islas. Con cuatro espejos quebrados se agrietará el Gran Espejo y se abrirá la Sala de la Carta a su pie; los otros cuatro son voluntarios y, cuando caiga el último, Ludovica quedará libre.",
+ "victoria": {
+  "titulo": "¡Has quebrado los ocho espejos y Ludovica es libre!",
+  "foco": [
+   4098,
+   2106
+  ],
+  "vista": 11
+ },
+ "secuenciaFinal": {
+  "tipo": "despertar",
+  "color": "#ffe08a",
+  "brillo": "#f2c14e",
+  "camara": {
+   "foco": [
+    4098,
+    1959
+   ],
+   "vista": 12,
+   "dur": 9
+  },
+  "filtroInicio": "brightness(.75) saturate(.6)",
+  "filtro": "brightness(1.15) saturate(1.3)",
+  "textoCarta": "¡La Carta de la Voz de los Pares brilla en tu mano!",
+  "textos": [
+   "El Gremio señala al Gran Espejo con una sola voz y el cristal estalla en mil esquirlas de luz.",
+   "La retroalimentación que ilumina ha vencido a la que solo juzga: la tormenta se abre y vuelve el color.",
+   "De entre las esquirlas sale Ludovica, libre, con su dado brillando en la mano.",
+   "La luz del Faro sube al 90 %."
+  ],
+  "fin": "Continuará en la decimoquinta luna…",
+  "anticipo": "La luna ha cambiado quince veces. En la plaza de Ludeia se prepara la Última Partida."
+ }
+}
