@@ -1,0 +1,101 @@
+{
+ "atlas": "elementos.webp",
+ "piezas": {
+  "ludovica_carta": {
+   "x": 0,
+   "y": 0,
+   "w": 439,
+   "h": 686,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "brasero_avivado": {
+   "x": 441,
+   "y": 0,
+   "w": 225,
+   "h": 402,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "brasero_ceniza": {
+   "x": 668,
+   "y": 0,
+   "w": 225,
+   "h": 400,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "mesa_cartas": {
+   "x": 895,
+   "y": 0,
+   "w": 437,
+   "h": 325,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "mesa_cartas_on": {
+   "x": 1334,
+   "y": 0,
+   "w": 450,
+   "h": 325,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "pluma": {
+   "x": 1786,
+   "y": 0,
+   "w": 206,
+   "h": 287,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "fuego_3": {
+   "x": 0,
+   "y": 688,
+   "w": 360,
+   "h": 285,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "fuego_4": {
+   "x": 362,
+   "y": 688,
+   "w": 365,
+   "h": 285,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "fuego_2": {
+   "x": 729,
+   "y": 688,
+   "w": 335,
+   "h": 281,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "fuego_1": {
+   "x": 1066,
+   "y": 688,
+   "w": 330,
+   "h": 280,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "dado20": {
+   "x": 1398,
+   "y": 688,
+   "w": 234,
+   "h": 260,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "carta_blanca": {
+   "x": 1634,
+   "y": 688,
+   "w": 144,
+   "h": 246,
+   "ancla": "suelo",
+   "aditivo": false
+  }
+ }
+}

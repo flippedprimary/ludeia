@@ -1,0 +1,1119 @@
+{
+ "personaje": {
+  "altura": 360,
+  "radio": 46,
+  "velocidad": 640
+ },
+ "camara": {
+  "vistaAlturas": 6.5,
+  "vistaMin": 4,
+  "vistaMax": 14,
+  "suavizado": 6,
+  "zonaMuerta": [
+   0.12,
+   0.1
+  ]
+ },
+ "aspectoDado": {
+  "apagado": "brasero_ceniza",
+  "encendido": "brasero_avivado",
+  "ancho": 280,
+  "tinteApagado": "#b9b2a6",
+  "alturaHalo": 0.55,
+  "escalaHalo": 0.6,
+  "chispas": true,
+  "abrirAlLlegar": true
+ },
+ "efectos": {
+  "encender": [
+   "efecto_anillo",
+   "efecto_chispas"
+  ],
+  "oraculo": "efecto_rayo"
+ },
+ "particulas": [
+  {
+   "tipo": "polvo",
+   "cantidad": 110
+  }
+ ],
+ "_ayuda": "Configuración del nivel en coordenadas del mundo (8192x4608). La edita editor.html; ludeia25.py la publica.",
+ "nombre": "Reino de la Última Partida",
+ "sesion": 15,
+ "mapa": "mapas/15_tablero.png",
+ "inicio": [
+  2883,
+  4006
+ ],
+ "transitable": [
+  {
+   "nombre": "tablero",
+   "exterior": [
+    [
+     7702,
+     3018
+    ],
+    [
+     7699,
+     2996
+    ],
+    [
+     7682,
+     2970
+    ],
+    [
+     7636,
+     2941
+    ],
+    [
+     7560,
+     2920
+    ],
+    [
+     7134,
+     2527
+    ],
+    [
+     6724,
+     2399
+    ],
+    [
+     6357,
+     2152
+    ],
+    [
+     6145,
+     1936
+    ],
+    [
+     5768,
+     1814
+    ],
+    [
+     5635,
+     1823
+    ],
+    [
+     5292,
+     1691
+    ],
+    [
+     5227,
+     1654
+    ],
+    [
+     4945,
+     1545
+    ],
+    [
+     4900,
+     1538
+    ],
+    [
+     4795,
+     862
+    ],
+    [
+     4177,
+     862
+    ],
+    [
+     4081,
+     1535
+    ],
+    [
+     3506,
+     1587
+    ],
+    [
+     3108,
+     1774
+    ],
+    [
+     2608,
+     1872
+    ],
+    [
+     2249,
+     1998
+    ],
+    [
+     2216,
+     2031
+    ],
+    [
+     2198,
+     2080
+    ],
+    [
+     2199,
+     2119
+    ],
+    [
+     2216,
+     2160
+    ],
+    [
+     2215,
+     2423
+    ],
+    [
+     1737,
+     2353
+    ],
+    [
+     1137,
+     2243
+    ],
+    [
+     743,
+     2374
+    ],
+    [
+     715,
+     2391
+    ],
+    [
+     496,
+     2613
+    ],
+    [
+     482,
+     2649
+    ],
+    [
+     431,
+     2938
+    ],
+    [
+     440,
+     2980
+    ],
+    [
+     469,
+     3020
+    ],
+    [
+     924,
+     3373
+    ],
+    [
+     961,
+     3387
+    ],
+    [
+     1384,
+     3480
+    ],
+    [
+     2318,
+     3970
+    ],
+    [
+     2684,
+     4018
+    ],
+    [
+     3272,
+     4206
+    ],
+    [
+     3665,
+     4254
+    ],
+    [
+     3728,
+     4247
+    ],
+    [
+     4559,
+     4427
+    ],
+    [
+     5411,
+     4205
+    ],
+    [
+     5485,
+     4206
+    ],
+    [
+     5892,
+     4034
+    ],
+    [
+     5969,
+     4013
+    ],
+    [
+     6026,
+     3970
+    ],
+    [
+     6035,
+     3936
+    ],
+    [
+     6025,
+     3913
+    ],
+    [
+     6207,
+     3746
+    ],
+    [
+     6905,
+     3635
+    ],
+    [
+     7388,
+     3307
+    ],
+    [
+     7438,
+     3283
+    ],
+    [
+     7566,
+     3103
+    ],
+    [
+     7661,
+     3069
+    ],
+    [
+     7691,
+     3043
+    ]
+   ],
+   "agujeros": [
+    [
+     [
+      6015,
+      3596
+     ],
+     [
+      5754,
+      3842
+     ],
+     [
+      5409,
+      3984
+     ],
+     [
+      5362,
+      4017
+     ],
+     [
+      4558,
+      4228
+     ],
+     [
+      3779,
+      4058
+     ],
+     [
+      3733,
+      4030
+     ],
+     [
+      3699,
+      4020
+     ],
+     [
+      3309,
+      3974
+     ],
+     [
+      2965,
+      3864
+     ],
+     [
+      3082,
+      3752
+     ],
+     [
+      3201,
+      3560
+     ],
+     [
+      3872,
+      3445
+     ],
+     [
+      4677,
+      3358
+     ],
+     [
+      5608,
+      3196
+     ],
+     [
+      5885,
+      3283
+     ],
+     [
+      5987,
+      3476
+     ]
+    ],
+    [
+     [
+      688,
+      2723
+     ],
+     [
+      842,
+      2567
+     ],
+     [
+      1143,
+      2462
+     ],
+     [
+      1704,
+      2566
+     ],
+     [
+      2251,
+      2646
+     ],
+     [
+      2334,
+      2693
+     ],
+     [
+      2353,
+      2725
+     ],
+     [
+      2383,
+      2746
+     ],
+     [
+      2509,
+      2794
+     ],
+     [
+      2928,
+      2877
+     ],
+     [
+      3086,
+      3121
+     ],
+     [
+      3345,
+      3297
+     ],
+     [
+      3118,
+      3336
+     ],
+     [
+      3063,
+      3362
+     ],
+     [
+      3036,
+      3394
+     ],
+     [
+      3020,
+      3440
+     ],
+     [
+      2917,
+      3613
+     ],
+     [
+      2709,
+      3805
+     ],
+     [
+      2386,
+      3765
+     ],
+     [
+      1472,
+      3283
+     ],
+     [
+      1028,
+      3182
+     ],
+     [
+      657,
+      2893
+     ]
+    ],
+    [
+     [
+      5384,
+      2473
+     ],
+     [
+      5695,
+      2295
+     ],
+     [
+      5773,
+      2275
+     ],
+     [
+      5819,
+      2245
+     ],
+     [
+      5839,
+      2210
+     ],
+     [
+      5831,
+      2178
+     ],
+     [
+      5798,
+      2146
+     ],
+     [
+      5746,
+      2122
+     ],
+     [
+      5751,
+      2036
+     ],
+     [
+      6028,
+      2120
+     ],
+     [
+      6215,
+      2315
+     ],
+     [
+      6621,
+      2589
+     ],
+     [
+      6992,
+      2713
+     ],
+     [
+      7280,
+      2981
+     ],
+     [
+      7273,
+      3028
+     ],
+     [
+      7307,
+      3067
+     ],
+     [
+      7264,
+      3130
+     ],
+     [
+      6823,
+      3433
+     ],
+     [
+      6221,
+      3526
+     ],
+     [
+      6184,
+      3386
+     ],
+     [
+      6047,
+      3108
+     ],
+     [
+      5992,
+      3070
+     ],
+     [
+      5687,
+      2972
+     ],
+     [
+      5416,
+      2690
+     ]
+    ],
+    [
+     [
+      5516,
+      2009
+     ],
+     [
+      5510,
+      2119
+     ],
+     [
+      5444,
+      2149
+     ],
+     [
+      5405,
+      2191
+     ],
+     [
+      5190,
+      2311
+     ],
+     [
+      5157,
+      2344
+     ],
+     [
+      5139,
+      2393
+     ],
+     [
+      5197,
+      2789
+     ],
+     [
+      5222,
+      2827
+     ],
+     [
+      5384,
+      2996
+     ],
+     [
+      4643,
+      3125
+     ],
+     [
+      3858,
+      3211
+     ],
+     [
+      3541,
+      3143
+     ],
+     [
+      3264,
+      2963
+     ],
+     [
+      3100,
+      2708
+     ],
+     [
+      3059,
+      2670
+     ],
+     [
+      3020,
+      2655
+     ],
+     [
+      2595,
+      2573
+     ],
+     [
+      2412,
+      2467
+     ],
+     [
+      2413,
+      2186
+     ],
+     [
+      2680,
+      2096
+     ],
+     [
+      3180,
+      1998
+     ],
+     [
+      3570,
+      1814
+     ],
+     [
+      4481,
+      1743
+     ],
+     [
+      4872,
+      1770
+     ]
+    ]
+   ]
+  }
+ ],
+ "dados": [
+  {
+   "id": "Z1",
+   "x": 3285,
+   "y": 4089,
+   "radio": 420,
+   "elemento": "brasero_ceniza",
+   "elementoActivo": "brasero_avivado",
+   "color": "#ffb060",
+   "desplazamiento": [
+    0,
+    12
+   ]
+  },
+  {
+   "id": "Z2",
+   "x": 3848,
+   "y": 3330,
+   "radio": 420,
+   "elemento": "brasero_ceniza",
+   "elementoActivo": "brasero_avivado",
+   "color": "#ffb060",
+   "desplazamiento": [
+    0,
+    12
+   ]
+  },
+  {
+   "id": "Z3",
+   "x": 2549,
+   "y": 2684,
+   "radio": 420,
+   "elemento": "brasero_ceniza",
+   "elementoActivo": "brasero_avivado",
+   "color": "#ffb060",
+   "desplazamiento": [
+    0,
+    12
+   ]
+  },
+  {
+   "id": "Z4",
+   "x": 2647,
+   "y": 1983,
+   "radio": 420,
+   "elemento": "brasero_ceniza",
+   "elementoActivo": "brasero_avivado",
+   "color": "#ffb060",
+   "desplazamiento": [
+    0,
+    12
+   ]
+  },
+  {
+   "id": "Z5",
+   "x": 5623,
+   "y": 2204,
+   "radio": 420,
+   "elemento": "brasero_ceniza",
+   "elementoActivo": "brasero_avivado",
+   "color": "#ffb060",
+   "desplazamiento": [
+    0,
+    12
+   ]
+  },
+  {
+   "id": "Z6",
+   "x": 5623,
+   "y": 3075,
+   "radio": 420,
+   "elemento": "brasero_ceniza",
+   "elementoActivo": "brasero_avivado",
+   "color": "#ffb060",
+   "desplazamiento": [
+    0,
+    12
+   ]
+  },
+  {
+   "id": "Z7",
+   "x": 7486,
+   "y": 3012,
+   "radio": 420,
+   "elemento": "brasero_ceniza",
+   "elementoActivo": "brasero_avivado",
+   "color": "#ffb060",
+   "desplazamiento": [
+    0,
+    12
+   ]
+  },
+  {
+   "id": "Z8",
+   "x": 5819,
+   "y": 3942,
+   "radio": 420,
+   "elemento": "brasero_ceniza",
+   "elementoActivo": "brasero_avivado",
+   "color": "#ffb060",
+   "desplazamiento": [
+    0,
+    12
+   ]
+  }
+ ],
+ "oraculo": {
+  "puerta": [
+   4471,
+   784
+  ],
+  "zona": [
+   [
+    4275,
+    881
+   ],
+   [
+    4667,
+    881
+   ],
+   [
+    4667,
+    999
+   ],
+   [
+    4275,
+    999
+   ]
+  ]
+ },
+ "objetos": [
+  {
+   "elemento": "dado20",
+   "x": 4098,
+   "y": 2321,
+   "ancho": 300,
+   "radio": 900,
+   "sinEfecto": true,
+   "interaccion": {
+    "titulo": "La mesa del Maestro de Juego",
+    "texto": [
+     "La luna ha cambiado quince veces. En la plaza de Ludeia, frente al Faro, se celebra la Última Partida.",
+     "El tablero reúne un reto de cada reino visitado y el Gremio juega las cartas del Mazo Primordial. Cuando la última cae sobre la mesa, el Faro arde al 100 % y los Durmientes despiertan.",
+     "Aviva las ocho llamas del tablero, una por cada tema: con cuatro se abrirá la puerta del Faro. Ludovica te espera con la decimoquinta carta: esta no se gana, se escribe."
+    ]
+   }
+  },
+  {
+   "elemento": "ludovica_carta",
+   "activar": "oraculo",
+   "oculto": true,
+   "fijo": true,
+   "x": 4697,
+   "y": 1009,
+   "ancho": 250
+  },
+  {
+   "elemento": "carta_blanca",
+   "activar": "progreso:8",
+   "oculto": true,
+   "fijo": true,
+   "x": 3922,
+   "y": 3506,
+   "ancho": 230,
+   "sinEfecto": true
+  },
+  {
+   "elemento": "pluma",
+   "activar": "progreso:8",
+   "oculto": true,
+   "fijo": true,
+   "x": 4314,
+   "y": 3506,
+   "ancho": 260,
+   "sinEfecto": true
+  },
+  {
+   "elemento": "fuego_1",
+   "activar": "progreso:8",
+   "oculto": true,
+   "sinEfecto": true,
+   "fondo": true,
+   "x": 2794,
+   "y": 612,
+   "ancho": 520
+  },
+  {
+   "elemento": "fuego_2",
+   "activar": "progreso:8",
+   "oculto": true,
+   "sinEfecto": true,
+   "fondo": true,
+   "x": 3456,
+   "y": 539,
+   "ancho": 520
+  },
+  {
+   "elemento": "fuego_3",
+   "activar": "progreso:8",
+   "oculto": true,
+   "sinEfecto": true,
+   "fondo": true,
+   "x": 5564,
+   "y": 686,
+   "ancho": 520
+  },
+  {
+   "elemento": "fuego_4",
+   "activar": "progreso:8",
+   "oculto": true,
+   "sinEfecto": true,
+   "fondo": true,
+   "x": 5956,
+   "y": 514,
+   "ancho": 520
+  },
+  {
+   "elemento": "efecto_rayo",
+   "activar": "progreso:8",
+   "oculto": true,
+   "sinEfecto": true,
+   "fondo": true,
+   "x": 4471,
+   "y": 686,
+   "ancho": 900
+  }
+ ],
+ "recortes": [],
+ "luces": [
+  {
+   "x": 3750,
+   "y": 832,
+   "r": 320,
+   "color": "#ffb060",
+   "parpadeo": 0.2
+  },
+  {
+   "x": 4069,
+   "y": 735,
+   "r": 300,
+   "color": "#ffb060",
+   "parpadeo": 0.2
+  },
+  {
+   "x": 4853,
+   "y": 735,
+   "r": 300,
+   "color": "#ffb060",
+   "parpadeo": 0.2
+  },
+  {
+   "x": 5197,
+   "y": 832,
+   "r": 320,
+   "color": "#ffb060",
+   "parpadeo": 0.2
+  },
+  {
+   "x": 3824,
+   "y": 1298,
+   "r": 300,
+   "color": "#ffb060",
+   "parpadeo": 0.2
+  },
+  {
+   "x": 5099,
+   "y": 1322,
+   "r": 300,
+   "color": "#ffb060",
+   "parpadeo": 0.2
+  },
+  {
+   "x": 2108,
+   "y": 1885,
+   "r": 280,
+   "color": "#ffd28a",
+   "parpadeo": 0.2
+  },
+  {
+   "x": 3000,
+   "y": 2546,
+   "r": 280,
+   "color": "#ffd28a",
+   "parpadeo": 0.2
+  },
+  {
+   "x": 3285,
+   "y": 2130,
+   "r": 300,
+   "color": "#ffd28a",
+   "parpadeo": 0.2
+  },
+  {
+   "x": 4927,
+   "y": 2106,
+   "r": 300,
+   "color": "#ffd28a",
+   "parpadeo": 0.2
+  },
+  {
+   "x": 3687,
+   "y": 2816,
+   "r": 280,
+   "color": "#ffd28a",
+   "parpadeo": 0.2
+  },
+  {
+   "x": 4633,
+   "y": 2816,
+   "r": 280,
+   "color": "#ffd28a",
+   "parpadeo": 0.2
+  },
+  {
+   "x": 1716,
+   "y": 2620,
+   "r": 260,
+   "color": "#ffd28a",
+   "parpadeo": 0.2
+  },
+  {
+   "x": 5255,
+   "y": 2546,
+   "r": 260,
+   "color": "#ffd28a",
+   "parpadeo": 0.2
+  },
+  {
+   "x": 6814,
+   "y": 2155,
+   "r": 420,
+   "color": "#ff8a40",
+   "parpadeo": 0.2
+  },
+  {
+   "x": 1128,
+   "y": 2938,
+   "r": 360,
+   "color": "#c9a0ff",
+   "parpadeo": 0.2
+  },
+  {
+   "x": 196,
+   "y": 416,
+   "r": 260,
+   "color": "#ffd28a",
+   "parpadeo": 0.2
+  },
+  {
+   "x": 8040,
+   "y": 416,
+   "r": 260,
+   "color": "#ffd28a",
+   "parpadeo": 0.2
+  },
+  {
+   "x": 4471,
+   "y": 147,
+   "r": 700,
+   "color": "#ffe7a0",
+   "parpadeo": 0.1
+  },
+  {
+   "x": 4098,
+   "y": 2155,
+   "r": 520,
+   "color": "#ffe7a0",
+   "parpadeo": 0.1
+  }
+ ],
+ "agua": [],
+ "descubrimientos": [
+  {
+   "id": "escalinata",
+   "zona": [
+    4167,
+    1420,
+    735,
+    206
+   ],
+   "foco": [
+    4471,
+    588
+   ],
+   "vista": 8,
+   "titulo": "La escalinata del Faro"
+  },
+  {
+   "id": "mesa",
+   "zona": [
+    3726,
+    3207,
+    784,
+    206
+   ],
+   "foco": [
+    4098,
+    2448
+   ],
+   "vista": 9,
+   "titulo": "La mesa del Maestro de Juego"
+  },
+  {
+   "id": "gradas",
+   "zona": [
+    3138,
+    1802,
+    539,
+    147
+   ],
+   "foco": [
+    735,
+    1322
+   ],
+   "vista": 9,
+   "titulo": "Las gradas de los Durmientes"
+  }
+ ],
+ "grisalla": {
+  "modo": "color",
+  "recuperar": false,
+  "saturacion": 0.0,
+  "oscuridad": 0.62,
+  "niebla": 0.0,
+  "zonas": []
+ },
+ "elementos": "elementos.json",
+ "vocabulario": {
+  "singular": "llama",
+  "plural": "llamas",
+  "participio": "avivada",
+  "articulo": "la"
+ },
+ "mision": "Aviva las ocho llamas del tablero, una por cada tema. Con cuatro llamas avivadas se abrirá la puerta del Faro, en lo alto de la escalinata, donde te espera Ludovica con la Sala de la Carta; las otras cuatro son voluntarias y puedes seguir para avivarlas todas.",
+ "victoria": {
+  "titulo": "¡Has avivado las ocho llamas y el Faro arde al 100 %!",
+  "foco": [
+   4471,
+   1469
+  ],
+  "vista": 12
+ },
+ "secuenciaFinal": {
+  "tipo": "despertar",
+  "color": "#ffe08a",
+  "brillo": "#f2c14e",
+  "camara": {
+   "foco": [
+    4412,
+    1469
+   ],
+   "vista": 14,
+   "dur": 10
+  },
+  "filtroInicio": "brightness(.85) saturate(.85)",
+  "filtro": "brightness(1.15) saturate(1.35)",
+  "textoCarta": "¡La Carta del Maestro de Juego brilla en tu mano!",
+  "textos": [
+   "Las ocho llamas suben hasta el Faro y su luz barre el tablero entero.",
+   "El Faro arde al 100 % y los Durmientes de las gradas recuperan el color: te miran, eran tus alumnos.",
+   "Ludovica te devuelve su dado y te entrega la última carta: esta no se gana, se escribe.",
+   "La pizarra se abre de nuevo y apareces en tu aula, que ya no es gris."
+  ],
+  "fin": "Fin de la Última Partida",
+  "anticipo": "Ludeia siempre fue tu clase. Y ahora la partida la diriges tú."
+ }
+}
