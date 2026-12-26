@@ -15,9 +15,9 @@
   ]
  },
  "aspectoDado": {
-  "apagado": "espejo_tachado",
-  "encendido": "espejo_quebrado",
-  "ancho": 400,
+  "apagado": "espejo_tachado_v2",
+  "encendido": "espejo_quebrado_v2",
+  "ancho": 480,
   "tinteApagado": "#b9b2a6",
   "alturaHalo": 0.6,
   "escalaHalo": 0.55,
@@ -1016,12 +1016,13 @@
    "x": 2745,
    "y": 3291,
    "radio": 440,
-   "elemento": "espejo_tachado",
-   "elementoActivo": "espejo_quebrado",
+   "elemento": "espejo_tachado_v2",
+   "elementoActivo": "espejo_quebrado_v2",
    "color": "#ffd27a",
+   "ancho": 540,
    "desplazamiento": [
-    -59,
-    -98
+    -34,
+    -16
    ]
   },
   {
@@ -1029,12 +1030,13 @@
    "x": 1103,
    "y": 2488,
    "radio": 440,
-   "elemento": "espejo_tachado",
-   "elementoActivo": "espejo_quebrado",
+   "elemento": "espejo_tachado_v2",
+   "elementoActivo": "espejo_quebrado_v2",
    "color": "#ffd27a",
+   "ancho": 500,
    "desplazamiento": [
-    -64,
-    -59
+    -54,
+    36
    ]
   },
   {
@@ -1042,12 +1044,13 @@
    "x": 1177,
    "y": 1528,
    "radio": 440,
-   "elemento": "espejo_tachado",
-   "elementoActivo": "espejo_quebrado",
+   "elemento": "espejo_tachado_v2",
+   "elementoActivo": "espejo_quebrado_v2",
    "color": "#ffd27a",
+   "ancho": 479,
    "desplazamiento": [
-    -25,
-    -59
+    -30,
+    4
    ]
   },
   {
@@ -1055,12 +1058,13 @@
    "x": 2476,
    "y": 1004,
    "radio": 440,
-   "elemento": "espejo_tachado",
-   "elementoActivo": "espejo_quebrado",
+   "elemento": "espejo_tachado_v2",
+   "elementoActivo": "espejo_quebrado_v2",
    "color": "#ffd27a",
+   "ancho": 449,
    "desplazamiento": [
-    -39,
-    -69
+    0,
+    8
    ]
   },
   {
@@ -1068,12 +1072,13 @@
    "x": 5711,
    "y": 965,
    "radio": 440,
-   "elemento": "espejo_tachado",
-   "elementoActivo": "espejo_quebrado",
+   "elemento": "espejo_tachado_v2",
+   "elementoActivo": "espejo_quebrado_v2",
    "color": "#ffd27a",
+   "ancho": 438,
    "desplazamiento": [
-    0,
-    -54
+    -19,
+    33
    ]
   },
   {
@@ -1081,12 +1086,13 @@
    "x": 7060,
    "y": 1518,
    "radio": 440,
-   "elemento": "espejo_tachado",
-   "elementoActivo": "espejo_quebrado",
+   "elemento": "espejo_tachado_v2",
+   "elementoActivo": "espejo_quebrado_v2",
    "color": "#ffd27a",
+   "ancho": 479,
    "desplazamiento": [
-    10,
-    -69
+    0,
+    14
    ]
   },
   {
@@ -1094,12 +1100,13 @@
    "x": 7099,
    "y": 2497,
    "radio": 440,
-   "elemento": "espejo_tachado",
-   "elementoActivo": "espejo_quebrado",
+   "elemento": "espejo_tachado_v2",
+   "elementoActivo": "espejo_quebrado_v2",
    "color": "#ffd27a",
+   "ancho": 500,
    "desplazamiento": [
-    20,
-    -69
+    63,
+    27
    ]
   },
   {
@@ -1107,12 +1114,13 @@
    "x": 5540,
    "y": 3281,
    "radio": 440,
-   "elemento": "espejo_tachado",
-   "elementoActivo": "espejo_quebrado",
+   "elemento": "espejo_tachado_v2",
+   "elementoActivo": "espejo_quebrado_v2",
    "color": "#ffd27a",
+   "ancho": 540,
    "desplazamiento": [
-    -39,
-    -88
+    -64,
+    -11
    ]
   }
  ],
@@ -1147,10 +1155,10 @@
    "activar": "oraculo",
    "desaparecer": "progreso:8",
    "fondo": true,
-   "x": 4098,
-   "y": 2360,
-   "ancho": 1935,
-   "anchoActivo": 1830,
+   "x": 4084,
+   "y": 2434,
+   "ancho": 2059,
+   "anchoActivo": 2049,
    "radio": 760,
    "interaccion": {
     "titulo": "El Gran Espejo de la Grisalla",
@@ -1167,9 +1175,9 @@
    "oculto": true,
    "fijo": true,
    "fondo": true,
-   "x": 4098,
-   "y": 2360,
-   "ancho": 1866
+   "x": 4170,
+   "y": 2429,
+   "ancho": 2142
   },
   {
    "elemento": "ludovica_dado",
@@ -1177,8 +1185,8 @@
    "oculto": true,
    "fijo": true,
    "x": 4098,
-   "y": 2644,
-   "ancho": 330
+   "y": 3193,
+   "ancho": 314
   },
   {
    "elemento": "gremio_1",
@@ -1186,9 +1194,9 @@
    "oculto": true,
    "fijo": true,
    "sinEfecto": true,
-   "x": 3844,
-   "y": 2801,
-   "ancho": 265
+   "x": 4045,
+   "y": 2630,
+   "ancho": 240
   },
   {
    "elemento": "gremio_2",
@@ -1196,9 +1204,9 @@
    "oculto": true,
    "fijo": true,
    "sinEfecto": true,
-   "x": 4353,
-   "y": 2801,
-   "ancho": 265
+   "x": 4157,
+   "y": 2762,
+   "ancho": 240
   },
   {
    "elemento": "gremio_3",
@@ -1206,9 +1214,9 @@
    "oculto": true,
    "fijo": true,
    "sinEfecto": true,
-   "x": 3667,
-   "y": 3075,
-   "ancho": 265
+   "x": 4035,
+   "y": 2894,
+   "ancho": 240
   },
   {
    "elemento": "gremio_4",
@@ -1216,9 +1224,9 @@
    "oculto": true,
    "fijo": true,
    "sinEfecto": true,
-   "x": 4530,
-   "y": 3075,
-   "ancho": 265
+   "x": 4167,
+   "y": 3026,
+   "ancho": 240
   },
   {
    "elemento": "efecto_rayo",

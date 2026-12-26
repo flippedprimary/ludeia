@@ -65,8 +65,24 @@
    "ancla": "suelo",
    "aditivo": false
   },
-  "espejo_tachado": {
+  "espejo_tachado_v2": {
    "x": 936,
+   "y": 1400,
+   "w": 270,
+   "h": 401,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "espejo_quebrado_v2": {
+   "x": 1208,
+   "y": 1400,
+   "w": 268,
+   "h": 400,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "espejo_tachado": {
+   "x": 1478,
    "y": 1400,
    "w": 216,
    "h": 377,
@@ -74,7 +90,7 @@
    "aditivo": false
   },
   "espejo_quebrado": {
-   "x": 1154,
+   "x": 1696,
    "y": 1400,
    "w": 223,
    "h": 376,
