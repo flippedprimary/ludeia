@@ -88,7 +88,8 @@
       // aspecto del punto de interacción: aspectoDado {apagado, encendido, ancho, tinteApagado?, desplazamiento?, alturaHalo?}; cada dado puede fijar «elemento» (mismo recurso con tinte apagado, o su propio estado inicial), «elementoActivo» (estado activado propio) y «color»
       const AD = nivel.aspectoDado, nomA = d.elemento || (AD && AD.apagado), arte = AD && pieza(nomA);
       const sp = new PIXI.Sprite(arte || texD[0]);
-      if (arte) { anclar(sp, nomA); sp.scale.set(AD.ancho / EL.piezas[nomA].w); c.position.y += AD.ancho * 0.05; halo.scale.set(AD.ancho / 40 * (AD.escalaHalo || 1)); halo.y = -AD.ancho * (AD.alturaHalo || 0.55);
+      const anD = (AD && (d.ancho || AD.ancho)) || 0;   // cada dado puede fijar su propio «ancho» (espejos pintados de distinto tamaño)
+      if (arte) { anclar(sp, nomA); sp.scale.set(anD / EL.piezas[nomA].w); c.position.y += anD * 0.05; halo.scale.set(anD / 40 * (AD.escalaHalo || 1)); halo.y = -anD * (AD.alturaHalo || 0.55);
         const dz = d.desplazamiento || AD.desplazamiento; if (dz) { c.position.x += dz[0]; c.position.y += dz[1]; }   // por punto: sobre el centro de su pedestal
         if (d.elemento && AD.tinteApagado) sp.tint = AD.tinteApagado; if (d.color) halo.tint = d.color; }
       else { sp.anchor.set(.5, .78); sp.scale.set(0.95); }
