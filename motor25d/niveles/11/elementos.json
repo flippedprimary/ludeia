@@ -1,0 +1,77 @@
+{
+ "atlas": "elementos.webp",
+ "piezas": {
+  "pluma_misiones": {
+   "x": 0,
+   "y": 0,
+   "w": 1016,
+   "h": 966,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "puerta_torre_abierta": {
+   "x": 1018,
+   "y": 0,
+   "w": 369,
+   "h": 451,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "puerta_torre_cerrada": {
+   "x": 1389,
+   "y": 0,
+   "w": 367,
+   "h": 450,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "estandarte_izado": {
+   "x": 1758,
+   "y": 0,
+   "w": 276,
+   "h": 445,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "estandarte_pluma": {
+   "x": 0,
+   "y": 968,
+   "w": 289,
+   "h": 445,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "pergamino_pluma": {
+   "x": 291,
+   "y": 968,
+   "w": 288,
+   "h": 411,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "estandarte_enrollado": {
+   "x": 581,
+   "y": 968,
+   "w": 311,
+   "h": 408,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "mesa_misiones_activa": {
+   "x": 894,
+   "y": 968,
+   "w": 379,
+   "h": 338,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "mesa_misiones": {
+   "x": 1275,
+   "y": 968,
+   "w": 364,
+   "h": 334,
+   "ancla": "suelo",
+   "aditivo": false
+  }
+ }
+}
