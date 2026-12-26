@@ -43,6 +43,9 @@
     const Cap = s => s.charAt(0).toUpperCase() + s.slice(1);
     const zonaDe = id => contenido && contenido.zonas.find(z => z.id === id);
     let EL = null; try { EL = await (await fetch(op.elementos || "recursos/elementos.json")).json(); } catch (e) {}
+    // atlas propio del nivel (opcional, campo «elementos» de escena.json): sus piezas se suman a las compartidas
+    let ELN = null; if (nivel.elementos) try { ELN = await (await fetch(`${base}/${nivel.elementos}`)).json(); } catch (e) {}
+    if (ELN) { EL = EL || { piezas: {} }; for (const [k, v] of Object.entries(ELN.piezas)) EL.piezas[k] = Object.assign({}, v, { propia: true }); }
     const W = nivel.ancho, H = nivel.alto, P = nivel.personaje, CAM = nivel.camara;
 
     // ── capas
@@ -57,12 +60,13 @@
     let pc = 0; const avisar = () => eventos.carga && eventos.carga(pc);
     const pjCfg = typeof op.personaje === "string" ? { archivo: op.personaje } : op.personaje;
     const texPJ = PIXI.Assets.load(pjCfg.archivo);
-    const texEL = EL ? PIXI.Assets.load(EL.atlas) : Promise.resolve(null);
+    const texEL = EL && EL.atlas ? PIXI.Assets.load(EL.atlas) : Promise.resolve(null);
+    const texELN = ELN ? PIXI.Assets.load(`${base}/${ELN.atlas}`) : Promise.resolve(null);
     const texRec = nivel.recortes ? PIXI.Assets.load(`${base}/${nivel.recortes.atlas}`) : Promise.resolve(null);
     const texMini = PIXI.Assets.load(`${base}/${nivel.mini}`);
     await teselas.cargarBase(p => { pc = p * 0.8; avisar(); });
-    const [tPJ, tRec, , tEL] = await Promise.all([texPJ, texRec, texMini, texEL]); pc = 0.9; avisar();
-    const pieza = n => EL && tEL && EL.piezas[n] ? new PIXI.Texture({ source: tEL.source, frame: new PIXI.Rectangle(EL.piezas[n].x, EL.piezas[n].y, EL.piezas[n].w, EL.piezas[n].h) }) : null;
+    const [tPJ, tRec, , tEL, tELN] = await Promise.all([texPJ, texRec, texMini, texEL, texELN]); pc = 0.9; avisar();
+    const pieza = n => { const p = EL && EL.piezas[n], t = p && (p.propia ? tELN : tEL); return t ? new PIXI.Texture({ source: t.source, frame: new PIXI.Rectangle(p.x, p.y, p.w, p.h) }) : null; };
     const anclar = (s, n) => { const p = EL.piezas[n]; if (p.ancla === "centro") s.anchor.set(.5); else s.anchor.set(.5, .97); if (p.aditivo) s.blendMode = "add"; };
     const col = new L.Colision(nivel); pc = 1; avisar();
 
