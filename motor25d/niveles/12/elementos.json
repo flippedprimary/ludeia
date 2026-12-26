@@ -1,0 +1,85 @@
+{
+ "atlas": "elementos.webp",
+ "piezas": {
+  "estandarte_a": {
+   "x": 0,
+   "y": 0,
+   "w": 258,
+   "h": 472,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "estandarte_omega": {
+   "x": 260,
+   "y": 0,
+   "w": 258,
+   "h": 472,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "faro_mini": {
+   "x": 520,
+   "y": 0,
+   "w": 358,
+   "h": 470,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "faro_mini_on": {
+   "x": 880,
+   "y": 0,
+   "w": 424,
+   "h": 470,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "linterna_pedestal": {
+   "x": 1306,
+   "y": 0,
+   "w": 268,
+   "h": 433,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "linterna_pedestal_on": {
+   "x": 1576,
+   "y": 0,
+   "w": 288,
+   "h": 432,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "libro_abierto_on": {
+   "x": 0,
+   "y": 474,
+   "w": 404,
+   "h": 376,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "libro_abierto": {
+   "x": 406,
+   "y": 474,
+   "w": 398,
+   "h": 269,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "puente_aw_on": {
+   "x": 806,
+   "y": 474,
+   "w": 417,
+   "h": 267,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "puente_aw": {
+   "x": 1225,
+   "y": 474,
+   "w": 402,
+   "h": 260,
+   "ancla": "suelo",
+   "aditivo": false
+  }
+ }
+}

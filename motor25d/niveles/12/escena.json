@@ -1,0 +1,1347 @@
+{
+ "personaje": {
+  "altura": 360,
+  "radio": 46,
+  "velocidad": 640
+ },
+ "camara": {
+  "vistaAlturas": 6.5,
+  "vistaMin": 4,
+  "vistaMax": 14,
+  "suavizado": 6,
+  "zonaMuerta": [
+   0.12,
+   0.1
+  ]
+ },
+ "aspectoDado": {
+  "apagado": "linterna_pedestal",
+  "encendido": "linterna_pedestal_on",
+  "ancho": 330,
+  "tinteApagado": "#b9b2a6",
+  "alturaHalo": 0.7,
+  "escalaHalo": 0.55,
+  "chispas": true,
+  "abrirAlLlegar": true
+ },
+ "efectos": {
+  "encender": [
+   "efecto_anillo",
+   "efecto_chispas"
+  ],
+  "oraculo": "efecto_rayo"
+ },
+ "particulas": [
+  {
+   "tipo": "polvo",
+   "cantidad": 110
+  }
+ ],
+ "_ayuda": "Configuración del nivel en coordenadas del mundo (8192x4608). La edita editor.html; ludeia25.py la publica.",
+ "nombre": "Reino del Puente",
+ "sesion": 12,
+ "mapa": "mapas/12_jardin_lenguas.png",
+ "inicio": [
+  4096,
+  4432
+ ],
+ "transitable": [
+  {
+   "nombre": "jardin",
+   "exterior": [
+    [
+     452,
+     1964
+    ],
+    [
+     452,
+     1993
+    ],
+    [
+     467,
+     2020
+    ],
+    [
+     501,
+     2051
+    ],
+    [
+     566,
+     2084
+    ],
+    [
+     720,
+     2124
+    ],
+    [
+     897,
+     2140
+    ],
+    [
+     903,
+     2180
+    ],
+    [
+     922,
+     2216
+    ],
+    [
+     1184,
+     2528
+    ],
+    [
+     1127,
+     2658
+    ],
+    [
+     1117,
+     2703
+    ],
+    [
+     982,
+     2709
+    ],
+    [
+     859,
+     2726
+    ],
+    [
+     681,
+     2780
+    ],
+    [
+     621,
+     2817
+    ],
+    [
+     587,
+     2856
+    ],
+    [
+     578,
+     2893
+    ],
+    [
+     597,
+     2937
+    ],
+    [
+     632,
+     2970
+    ],
+    [
+     701,
+     3007
+    ],
+    [
+     879,
+     3056
+    ],
+    [
+     1086,
+     3075
+    ],
+    [
+     1333,
+     3062
+    ],
+    [
+     1341,
+     3111
+    ],
+    [
+     1466,
+     3418
+    ],
+    [
+     1487,
+     3454
+    ],
+    [
+     1529,
+     3494
+    ],
+    [
+     1485,
+     3549
+    ],
+    [
+     1480,
+     3578
+    ],
+    [
+     1489,
+     3611
+    ],
+    [
+     1529,
+     3654
+    ],
+    [
+     1589,
+     3690
+    ],
+    [
+     1769,
+     3745
+    ],
+    [
+     2017,
+     3771
+    ],
+    [
+     2207,
+     3765
+    ],
+    [
+     2347,
+     3745
+    ],
+    [
+     2475,
+     3711
+    ],
+    [
+     2558,
+     3674
+    ],
+    [
+     2619,
+     3622
+    ],
+    [
+     2633,
+     3593
+    ],
+    [
+     2635,
+     3561
+    ],
+    [
+     2616,
+     3523
+    ],
+    [
+     2558,
+     3476
+    ],
+    [
+     2475,
+     3439
+    ],
+    [
+     2347,
+     3405
+    ],
+    [
+     2098,
+     3379
+    ],
+    [
+     1908,
+     3385
+    ],
+    [
+     1774,
+     3405
+    ],
+    [
+     1677,
+     3312
+    ],
+    [
+     1552,
+     3008
+    ],
+    [
+     1622,
+     2970
+    ],
+    [
+     1657,
+     2937
+    ],
+    [
+     1674,
+     2903
+    ],
+    [
+     1668,
+     2859
+    ],
+    [
+     1622,
+     2808
+    ],
+    [
+     1545,
+     2768
+    ],
+    [
+     1442,
+     2736
+    ],
+    [
+     1339,
+     2718
+    ],
+    [
+     1383,
+     2615
+    ],
+    [
+     1805,
+     2423
+    ],
+    [
+     2257,
+     2342
+    ],
+    [
+     2729,
+     2369
+    ],
+    [
+     3360,
+     2467
+    ],
+    [
+     3420,
+     2462
+    ],
+    [
+     3495,
+     2519
+    ],
+    [
+     3585,
+     2562
+    ],
+    [
+     3791,
+     2617
+    ],
+    [
+     3763,
+     2620
+    ],
+    [
+     3753,
+     4603
+    ],
+    [
+     4439,
+     4603
+    ],
+    [
+     4429,
+     2620
+    ],
+    [
+     4401,
+     2617
+    ],
+    [
+     4610,
+     2561
+    ],
+    [
+     4701,
+     2517
+    ],
+    [
+     4773,
+     2462
+    ],
+    [
+     4832,
+     2467
+    ],
+    [
+     5463,
+     2369
+    ],
+    [
+     5935,
+     2342
+    ],
+    [
+     6387,
+     2423
+    ],
+    [
+     6809,
+     2615
+    ],
+    [
+     6854,
+     2718
+    ],
+    [
+     6750,
+     2736
+    ],
+    [
+     6639,
+     2772
+    ],
+    [
+     6565,
+     2812
+    ],
+    [
+     6524,
+     2859
+    ],
+    [
+     6518,
+     2903
+    ],
+    [
+     6535,
+     2937
+    ],
+    [
+     6570,
+     2970
+    ],
+    [
+     6640,
+     3008
+    ],
+    [
+     6515,
+     3312
+    ],
+    [
+     6418,
+     3405
+    ],
+    [
+     6175,
+     3379
+    ],
+    [
+     5985,
+     3385
+    ],
+    [
+     5845,
+     3405
+    ],
+    [
+     5713,
+     3440
+    ],
+    [
+     5634,
+     3476
+    ],
+    [
+     5576,
+     3523
+    ],
+    [
+     5557,
+     3561
+    ],
+    [
+     5566,
+     3611
+    ],
+    [
+     5617,
+     3663
+    ],
+    [
+     5713,
+     3709
+    ],
+    [
+     5839,
+     3744
+    ],
+    [
+     6094,
+     3771
+    ],
+    [
+     6284,
+     3765
+    ],
+    [
+     6423,
+     3745
+    ],
+    [
+     6603,
+     3690
+    ],
+    [
+     6658,
+     3658
+    ],
+    [
+     6703,
+     3611
+    ],
+    [
+     6712,
+     3578
+    ],
+    [
+     6707,
+     3549
+    ],
+    [
+     6662,
+     3495
+    ],
+    [
+     6705,
+     3454
+    ],
+    [
+     6726,
+     3418
+    ],
+    [
+     6851,
+     3111
+    ],
+    [
+     6859,
+     3062
+    ],
+    [
+     7106,
+     3075
+    ],
+    [
+     7305,
+     3057
+    ],
+    [
+     7483,
+     3010
+    ],
+    [
+     7556,
+     2972
+    ],
+    [
+     7595,
+     2937
+    ],
+    [
+     7614,
+     2893
+    ],
+    [
+     7605,
+     2856
+    ],
+    [
+     7571,
+     2817
+    ],
+    [
+     7513,
+     2781
+    ],
+    [
+     7422,
+     2747
+    ],
+    [
+     7326,
+     2725
+    ],
+    [
+     7075,
+     2703
+    ],
+    [
+     7065,
+     2658
+    ],
+    [
+     7008,
+     2528
+    ],
+    [
+     7270,
+     2216
+    ],
+    [
+     7289,
+     2180
+    ],
+    [
+     7295,
+     2140
+    ],
+    [
+     7464,
+     2125
+    ],
+    [
+     7607,
+     2091
+    ],
+    [
+     7700,
+     2044
+    ],
+    [
+     7725,
+     2020
+    ],
+    [
+     7741,
+     1983
+    ],
+    [
+     7725,
+     1937
+    ],
+    [
+     7652,
+     1884
+    ],
+    [
+     7554,
+     1850
+    ],
+    [
+     7419,
+     1825
+    ],
+    [
+     7303,
+     1817
+    ],
+    [
+     7137,
+     1822
+    ],
+    [
+     6988,
+     1845
+    ],
+    [
+     6881,
+     1879
+    ],
+    [
+     6827,
+     1909
+    ],
+    [
+     6790,
+     1948
+    ],
+    [
+     6781,
+     1983
+    ],
+    [
+     6797,
+     2020
+    ],
+    [
+     6831,
+     2051
+    ],
+    [
+     6890,
+     2081
+    ],
+    [
+     7061,
+     2128
+    ],
+    [
+     6865,
+     2360
+    ],
+    [
+     6462,
+     2179
+    ],
+    [
+     5980,
+     2087
+    ],
+    [
+     5427,
+     2117
+    ],
+    [
+     4873,
+     2201
+    ],
+    [
+     5565,
+     1756
+    ],
+    [
+     5992,
+     1632
+    ],
+    [
+     6033,
+     1610
+    ],
+    [
+     6062,
+     1569
+    ],
+    [
+     6132,
+     1590
+    ],
+    [
+     6268,
+     1611
+    ],
+    [
+     6429,
+     1616
+    ],
+    [
+     6534,
+     1609
+    ],
+    [
+     6646,
+     1590
+    ],
+    [
+     6736,
+     1563
+    ],
+    [
+     6798,
+     1532
+    ],
+    [
+     6835,
+     1491
+    ],
+    [
+     6839,
+     1457
+    ],
+    [
+     6824,
+     1430
+    ],
+    [
+     6742,
+     1377
+    ],
+    [
+     6611,
+     1341
+    ],
+    [
+     6429,
+     1322
+    ],
+    [
+     6268,
+     1327
+    ],
+    [
+     6132,
+     1348
+    ],
+    [
+     6019,
+     1385
+    ],
+    [
+     5961,
+     1421
+    ],
+    [
+     5480,
+     1556
+    ],
+    [
+     4607,
+     2112
+    ],
+    [
+     4574,
+     2146
+    ],
+    [
+     4330,
+     2090
+    ],
+    [
+     4312,
+     1616
+    ],
+    [
+     3880,
+     1616
+    ],
+    [
+     3862,
+     2090
+    ],
+    [
+     3618,
+     2146
+    ],
+    [
+     3582,
+     2109
+    ],
+    [
+     2712,
+     1556
+    ],
+    [
+     2231,
+     1421
+    ],
+    [
+     2164,
+     1381
+    ],
+    [
+     2095,
+     1356
+    ],
+    [
+     1995,
+     1336
+    ],
+    [
+     1872,
+     1323
+    ],
+    [
+     1646,
+     1331
+    ],
+    [
+     1483,
+     1365
+    ],
+    [
+     1382,
+     1416
+    ],
+    [
+     1357,
+     1447
+    ],
+    [
+     1353,
+     1481
+    ],
+    [
+     1382,
+     1522
+    ],
+    [
+     1433,
+     1554
+    ],
+    [
+     1516,
+     1583
+    ],
+    [
+     1646,
+     1607
+    ],
+    [
+     1763,
+     1616
+    ],
+    [
+     1910,
+     1612
+    ],
+    [
+     2025,
+     1598
+    ],
+    [
+     2130,
+     1569
+    ],
+    [
+     2159,
+     1610
+    ],
+    [
+     2200,
+     1632
+    ],
+    [
+     2627,
+     1756
+    ],
+    [
+     3319,
+     2201
+    ],
+    [
+     2765,
+     2117
+    ],
+    [
+     2212,
+     2087
+    ],
+    [
+     1730,
+     2179
+    ],
+    [
+     1327,
+     2360
+    ],
+    [
+     1131,
+     2128
+    ],
+    [
+     1302,
+     2081
+    ],
+    [
+     1361,
+     2051
+    ],
+    [
+     1395,
+     2020
+    ],
+    [
+     1411,
+     1983
+    ],
+    [
+     1402,
+     1948
+    ],
+    [
+     1369,
+     1912
+    ],
+    [
+     1322,
+     1884
+    ],
+    [
+     1224,
+     1850
+    ],
+    [
+     1089,
+     1825
+    ],
+    [
+     973,
+     1817
+    ],
+    [
+     807,
+     1822
+    ],
+    [
+     675,
+     1841
+    ],
+    [
+     566,
+     1873
+    ],
+    [
+     492,
+     1912
+    ]
+   ],
+   "agujeros": []
+  }
+ ],
+ "dados": [
+  {
+   "id": "Z1",
+   "x": 2058,
+   "y": 3575,
+   "radio": 440,
+   "elemento": "linterna_pedestal",
+   "elementoActivo": "linterna_pedestal_on",
+   "color": "#ffd27a",
+   "desplazamiento": [
+    0,
+    40
+   ]
+  },
+  {
+   "id": "Z2",
+   "x": 1127,
+   "y": 2889,
+   "radio": 440,
+   "elemento": "linterna_pedestal",
+   "elementoActivo": "linterna_pedestal_on",
+   "color": "#ffd27a",
+   "desplazamiento": [
+    0,
+    40
+   ]
+  },
+  {
+   "id": "Z3",
+   "x": 931,
+   "y": 1978,
+   "radio": 440,
+   "elemento": "linterna_pedestal",
+   "elementoActivo": "linterna_pedestal_on",
+   "color": "#ffd27a",
+   "desplazamiento": [
+    0,
+    40
+   ]
+  },
+  {
+   "id": "Z4",
+   "x": 1803,
+   "y": 1469,
+   "radio": 440,
+   "elemento": "linterna_pedestal",
+   "elementoActivo": "linterna_pedestal_on",
+   "color": "#ffd27a",
+   "desplazamiento": [
+    0,
+    40
+   ]
+  },
+  {
+   "id": "Z5",
+   "x": 6389,
+   "y": 1469,
+   "radio": 440,
+   "elemento": "linterna_pedestal",
+   "elementoActivo": "linterna_pedestal_on",
+   "color": "#ffd27a",
+   "desplazamiento": [
+    0,
+    40
+   ]
+  },
+  {
+   "id": "Z6",
+   "x": 7261,
+   "y": 1978,
+   "radio": 440,
+   "elemento": "linterna_pedestal",
+   "elementoActivo": "linterna_pedestal_on",
+   "color": "#ffd27a",
+   "desplazamiento": [
+    0,
+    40
+   ]
+  },
+  {
+   "id": "Z7",
+   "x": 7065,
+   "y": 2889,
+   "radio": 440,
+   "elemento": "linterna_pedestal",
+   "elementoActivo": "linterna_pedestal_on",
+   "color": "#ffd27a",
+   "desplazamiento": [
+    0,
+    40
+   ]
+  },
+  {
+   "id": "Z8",
+   "x": 6134,
+   "y": 3575,
+   "radio": 440,
+   "elemento": "linterna_pedestal",
+   "elementoActivo": "linterna_pedestal_on",
+   "color": "#ffd27a",
+   "desplazamiento": [
+    0,
+    40
+   ]
+  }
+ ],
+ "oraculo": {
+  "puerta": [
+   4140,
+   1449
+  ],
+  "zona": [
+   [
+    3944,
+    1645
+   ],
+   [
+    4336,
+    1645
+   ],
+   [
+    4336,
+    1773
+   ],
+   [
+    3944,
+    1773
+   ]
+  ]
+ },
+ "objetos": [
+  {
+   "elemento": "faro_mini",
+   "activo": "faro_mini_on",
+   "activar": "oraculo",
+   "x": 4096,
+   "y": 2448,
+   "ancho": 440,
+   "anchoActivo": 520,
+   "radio": 600,
+   "solido": [
+    150,
+    70
+   ],
+   "interaccion": {
+    "titulo": "El Faro de las Dos Lenguas",
+    "texto": [
+     "Cuando el Gremio tomó la Pluma, el dado habló con la voz de Ludovica: está atrapada en el corazón de la Grisalla y solo la Última Partida puede liberarla.",
+     "La Grisalla os persigue. Para escapar hay que cruzar el Puente de las Dos Lenguas, que solo sostiene a quien aprende contenidos en otro idioma sin perder el sentido.",
+     "En el Jardín de la Mente, las linternas se prenden con emoción, curiosidad, atención y novedad. Con cuatro prendidas se abrirá la Sala de la Carta; las otras cuatro son voluntarias."
+    ]
+   }
+  },
+  {
+   "elemento": "libro_abierto",
+   "activo": "libro_abierto_on",
+   "activar": "oraculo",
+   "x": 4140,
+   "y": 1631,
+   "ancho": 740,
+   "anchoActivo": 752
+  },
+  {
+   "elemento": "efecto_rayo",
+   "activar": "progreso:8",
+   "oculto": true,
+   "sinEfecto": true,
+   "x": 4096,
+   "y": 2302,
+   "ancho": 300
+  }
+ ],
+ "recortes": [
+  {
+   "nombre": "arco_entrada",
+   "poligono": [
+    [
+     3635,
+     2870
+    ],
+    [
+     4566,
+     2870
+    ],
+    [
+     4566,
+     3193
+    ],
+    [
+     3635,
+     3193
+    ]
+   ],
+   "base": 3193
+  }
+ ],
+ "luces": [
+  {
+   "x": 3273,
+   "y": 2987,
+   "r": 420,
+   "color": "#ffd28a",
+   "parpadeo": 0.18
+  },
+  {
+   "x": 4914,
+   "y": 2987,
+   "r": 420,
+   "color": "#ffd28a",
+   "parpadeo": 0.18
+  },
+  {
+   "x": 4096,
+   "y": 2938,
+   "r": 360,
+   "color": "#ffd28a",
+   "parpadeo": 0.18
+  },
+  {
+   "x": 4096,
+   "y": 255,
+   "r": 360,
+   "color": "#ffd28a",
+   "parpadeo": 0.18
+  },
+  {
+   "x": 3469,
+   "y": 1038,
+   "r": 320,
+   "color": "#ffd28a",
+   "parpadeo": 0.18
+  },
+  {
+   "x": 4664,
+   "y": 1038,
+   "r": 320,
+   "color": "#ffd28a",
+   "parpadeo": 0.18
+  },
+  {
+   "x": 735,
+   "y": 1175,
+   "r": 380,
+   "color": "#ffc070",
+   "parpadeo": 0.18
+  },
+  {
+   "x": 7962,
+   "y": 1518,
+   "r": 380,
+   "color": "#ffc070",
+   "parpadeo": 0.18
+  },
+  {
+   "x": 441,
+   "y": 1763,
+   "r": 300,
+   "color": "#d8b0ff",
+   "parpadeo": 0.18
+  },
+  {
+   "x": 7839,
+   "y": 2644,
+   "r": 300,
+   "color": "#d8b0ff",
+   "parpadeo": 0.18
+  },
+  {
+   "x": 4140,
+   "y": 1420,
+   "r": 560,
+   "color": "#ffe7a0",
+   "parpadeo": 0.1
+  }
+ ],
+ "agua": [],
+ "descubrimientos": [
+  {
+   "id": "arbol",
+   "zona": [
+    3871,
+    1616,
+    441,
+    176
+   ],
+   "foco": [
+    4140,
+    1077
+   ],
+   "vista": 7,
+   "titulo": "El Árbol de la Mente"
+  },
+  {
+   "id": "puente-abc",
+   "zona": [
+    1617,
+    2155,
+    1470,
+    235
+   ],
+   "foco": [
+    2303,
+    2302
+   ],
+   "vista": 8,
+   "titulo": "El Puente de las Dos Lenguas"
+  },
+  {
+   "id": "puente-griego",
+   "zona": [
+    5105,
+    2155,
+    1470,
+    235
+   ],
+   "foco": [
+    5889,
+    2302
+   ],
+   "vista": 8,
+   "titulo": "El puente alfa, beta, gamma"
+  }
+ ],
+ "grisalla": {
+  "modo": "color",
+  "recuperar": false,
+  "saturacion": 0.0,
+  "oscuridad": 0.62,
+  "niebla": 0.0,
+  "zonas": []
+ },
+ "elementos": "elementos.json",
+ "vocabulario": {
+  "singular": "linterna",
+  "plural": "linternas",
+  "participio": "prendida",
+  "articulo": "la"
+ },
+ "mision": "Responde a las preguntas de las ocho linternas del jardín. Con cuatro linternas prendidas se abrirá la Sala de la Carta, junto al árbol del libro; las otras cuatro son voluntarias y puedes seguir para prenderlas todas.",
+ "victoria": {
+  "titulo": "¡Has prendido las ocho linternas del Jardín de la Mente!",
+  "foco": [
+   4096,
+   2302
+  ],
+  "vista": 12
+ },
+ "secuenciaFinal": {
+  "tipo": "despertar",
+  "color": "#ffe08a",
+  "brillo": "#f2c14e",
+  "camara": {
+   "foco": [
+    4096,
+    2106
+   ],
+   "vista": 13,
+   "dur": 9
+  },
+  "filtroInicio": "brightness(.8) saturate(.8)",
+  "filtro": "brightness(1.15) saturate(1.3)",
+  "textoCarta": "¡La Carta de las Dos Lenguas brilla en tu mano!",
+  "textos": [
+   "Las ocho linternas brillan y el Jardín de la Mente despierta con emoción, curiosidad, atención y novedad.",
+   "Por el Puente de las Dos Lenguas cruzan ahora palabras de dos idiomas sin perder su sentido.",
+   "A lo lejos, en el horizonte, el Faro responde a tu luz.",
+   "La luz del Faro sube al 65 %."
+  ],
+  "fin": "Continuará en la decimotercera luna…",
+  "anticipo": "Entre las nubes asoma el casco de una nave legendaria: Gravedad Zero."
+ }
+}
