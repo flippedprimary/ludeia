@@ -1,0 +1,85 @@
+{
+ "atlas": "elementos.webp",
+ "piezas": {
+  "escotilla": {
+   "x": 0,
+   "y": 0,
+   "w": 325,
+   "h": 321,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "escotilla_abierta": {
+   "x": 327,
+   "y": 0,
+   "w": 386,
+   "h": 321,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "reactor_on": {
+   "x": 715,
+   "y": 0,
+   "w": 345,
+   "h": 316,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "reactor": {
+   "x": 1062,
+   "y": 0,
+   "w": 313,
+   "h": 313,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "motor_frio": {
+   "x": 1377,
+   "y": 0,
+   "w": 360,
+   "h": 306,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "motor_on": {
+   "x": 0,
+   "y": 323,
+   "w": 389,
+   "h": 306,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "propulsor_on": {
+   "x": 391,
+   "y": 323,
+   "w": 355,
+   "h": 305,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "bitacora_abierta": {
+   "x": 748,
+   "y": 323,
+   "w": 499,
+   "h": 298,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "bitacora": {
+   "x": 1249,
+   "y": 323,
+   "w": 331,
+   "h": 297,
+   "ancla": "suelo",
+   "aditivo": false
+  },
+  "propulsor": {
+   "x": 1582,
+   "y": 323,
+   "w": 361,
+   "h": 173,
+   "ancla": "suelo",
+   "aditivo": false
+  }
+ }
+}
